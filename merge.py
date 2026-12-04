@@ -13,6 +13,12 @@ def load(name):
     return json.load(open(os.path.join(HERE, name), encoding='utf-8'))
 
 
+def unescape(text):
+    """Translators wrote literal backslash escapes; the game wants real chars."""
+    return (text.replace('\\r\\n', '\n').replace('\\n', '\n')
+            .replace('\\r', '\r').replace('\\t', '\t'))
+
+
 def main():
     # worklist.txt was generated from strings_old.json; extra_ids.json covers
     # the strings found after the parser was generalised.
@@ -44,6 +50,7 @@ def main():
         cap = capacities.get(english, {}).get('min_capacity', 10**9)
         if len(tr) > cap:
             too_long.append((tid, len(tr), cap, tr[:70]))
+        tr = unescape(tr)
         eph = sorted(re.findall(r'%[a-zA-Z0-9]|\^[A-Za-z_0-9]+', english))
         tph = sorted(re.findall(r'%[a-zA-Z0-9]|\^[A-Za-z_0-9]+', tr))
         if eph != tph:
