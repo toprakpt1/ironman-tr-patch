@@ -59,9 +59,10 @@ def main():
     ap.add_argument('--backup', action='store_true',
                     help='for --target en, save originals as *.orig')
     ap.add_argument('--dry-run', action='store_true')
+    ap.add_argument('--translations', default=os.path.join(HERE, 'translations.json'))
     args = ap.parse_args()
 
-    translations = json.load(open(os.path.join(HERE, 'translations.json'), encoding='utf-8'))
+    translations = json.load(open(args.translations, encoding='utf-8'))
     worlds = set(args.worlds.split(',')) if args.worlds else None
 
     dirs = []
