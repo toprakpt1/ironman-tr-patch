@@ -1,0 +1,2308 @@
+0000|8| 
+0001|15|"IRON MAN"
+0002|8|%
+0003|31|(Iommi, Osbourne, Butler, Ward)
+0004|56|(whistles) For some people, I guess size does matter.
+0005|8|*
+0006|24|** REMOVE **Unknown, sir
+0007|56|** remove** Hmm...  Jarvis, scan those Afghan vehicles.
+0008|15|** remove** No!
+0009|40|** remove** Talk about sore losers...
+0010|79|**REMOVE** AIM pays well.  And my mind control research is almost complete.
+0011|72|**REMOVE** As I said, my boy. You need vision.  AIM obviously, has none.
+0012|24|**REMOVE** Boom.
+0013|47|**REMOVE** COMPLETE THE RT JUMP TRAINING.
+0014|56|**REMOVE** COMPLETED:\nCOMPLETE THE RT JUMP TRAINING.
+0015|56|**REMOVE** Containers breached, sir.  Leak detected.
+0016|56|**REMOVE** Excellent. Let's see what this suit can do.
+0017|31|**REMOVE** Get him on his cell.
+0018|31|**REMOVE** Get outta my face.
+0019|40|**REMOVE** Huh, should have known.
+0020|24|**REMOVE** I don't know.
+0021|40|**REMOVE** I don't serve anyone.
+0022|56|**REMOVE** I wonder if they backed everything up.
+0023|31|**REMOVE** I'm kidding, Jarvis.
+0024|63|**REMOVE** It wasn't me. Obadiah sent everyone home already.
+0025|72|**REMOVE** JARVIS: BE CAREFULL ABOUT THAT PROTON CANNON IRON MAN!
+0026|72|**REMOVE** JARVIS: NOW HEAD TO THE MAIN ISLAND AND DESTROY THE CANNON
+0027|83|**REMOVE** JARVIS: ONE MORE SHOULD BE ENOUGH TO DISABLE THE SHIELD AROUND THE CANON
+0028|47|**REMOVE** Let me guess, another missile?
+0029|56|**REMOVE** Let's try the impulse burst system, Jarvis.
+0030|56|**REMOVE** NEW OBJECTIVE:\nCOMPLETE THE RT JUMP TRAINING.
+0031|63|**REMOVE** Nice job Pepper... Remind me to give you a raise. 
+0032|24|**REMOVE** No, dead!
+0033|24|**REMOVE** No...
+0034|31|**REMOVE** Ok, this ends soon.
+0035|24|**REMOVE** Ok.  Hold on.
+0036|31|**REMOVE** Patch him through...
+0037|80|**REMOVE** Pepper. Call Danny Rand, tell him I'll be able to make our golf game.
+0038|31|**REMOVE** So you're done?
+0039|24|**REMOVE** Stane?  No.
+0040|47|**REMOVE** Stane? What the hell's going on?
+0041|47|**REMOVE** The shield is impenetrable, sir.
+0042|104|**REMOVE** This isn't a vacation, Tony.  They're moving.  Home.  But I don't think they're wanted there.
+0043|40|**REMOVE** Tony, what are you doing?
+0044|40|**REMOVE** Was there ever any doubt?
+0045|31|**REMOVE** What? Where is he?
+0046|47|**REMOVE** Where's a maid when you need one?
+0047|31|**REMOVE** Wooo, nice job.
+0048|63|**REMOVE** Wrong. You're a subcontractor. A low-rate vendor. 
+0049|24|**REMOVE** Yes sir.
+0050|24|**REMOVE** Yes, sir.
+0051|31|**REMOVE** You did it Tony.
+0052|92|**REMOVE** You serve men like us. Just take our money, build our weapons, and stay ignorant.
+0053|40|**REMOVE** You'll pay for that Stark!
+0054|56|**REMOVE** You're not coming back to the office?
+0055|72|**REMOVE** You're not going to believe this, everyone's gone already.
+0056|24|**Remove** No access?
+0057|15|**remove**
+0058|31|**remove** 1/6 CRATES DESTROYED
+0059|31|**remove** 2/6 CRATES DESTROYED
+0060|31|**remove** 3/6 CRATES DESTROYED
+0061|31|**remove** 4/6 CRATES DESTROYED
+0062|31|**remove** 5/6 CRATES DESTROYED
+0063|31|**remove** 6/6 CRATES DESTROYED
+0064|205|**remove** A scientist known as The Controller.  He's been conducting experiments on the human brain..  I guess he has figured out a way to remotely control the electrical impulses within the brain itself.
+0065|56|**remove** ALL STARK INDUSTRIES WEAPON CRATES DESTROYED
+0066|92|**remove** After I get through these men.  Think I could punch through that door back there?
+0067|31|**remove** Again, Stark. Again.
+0068|63|**remove** All purchased on the black market. Very lucrative.
+0069|127|**remove** Apparently there's a weapon convoy leaving for the main weapon cache soon. Should be as simple as following it back.
+0070|47|**remove** Are you asking me to steal, Rhodey?
+0071|31|**remove** Contact established.
+0072|72|**remove** Did I ever tell you the story of the rock and the cliff?
+0073|56|**remove** For some people, I guess size does matter.
+0074|72|**remove** From what I can tell those look like pretty nice digs.
+0075|63|**remove** Give us the suit, Stark, and I'll let you live!
+0076|31|**remove** Goodbye, my friend.
+0077|40|**remove** Haha. Very funny Stark.
+0078|56|**remove** I certainly hope you are joking, Stark.
+0079|56|**remove** I hear more men coming.  Leave.  Quickly.
+0080|101|**remove** I knew it! Only way they could charge a premium.  Though that's obsolete by our standards.
+0081|40|**remove** I need reinforcements.
+0082|31|**remove** I won't let you go.
+0083|47|**remove** I'll start the analysis right away.
+0084|40|**remove** I'm not asking permission.
+0085|31|**remove** If I fall from her
+0086|63|**remove** It's obscene. These men have no right to my weapons.
+0087|56|**remove** Jarvis, we need to disable those reactors. 
+0088|47|**remove** Let's see what this suit can do.
+0089|15|**remove** Mm.
+0090|24|**remove** No wait!
+0091|24|**remove** Pepper.
+0092|102|**remove** Perhaps they wanted something more cutting-edge, Mr. Stark. Something beyond what you sell.
+0093|63|**remove** Perhaps you should test more of your weapon systems.
+0094|24|**remove** So are YOU.
+0095|47|**remove** Sounds ridiculous. I'm interested.
+0096|63|**remove** Stand by, Jarvis. I'm going to cut my repulsor jets.
+0097|56|**remove** The heart is powering the suit perfectly! 
+0098|79|**remove** There are many Stark weapons in this cave. I'll take care of it.
+0099|92|**remove** There are many more of your weapons outside this cave, but  think about survival.
+0100|56|**remove** This cave is FULL of Stark technology.
+0101|56|**remove** Time waits for no one.  You must leave.
+0102|82|**remove** Tony Stark, you know I'm gone, but it seems my memory still haunts you…
+0103|24|**remove** Tony.
+0104|24|**remove** Uh oh.
+0105|56|**remove** Very nice weapon. The Afghans will thank you.
+0106|56|**remove** We're not leaving until we have that suit.
+0107|79|**remove** Weapons systems are based on Stark Industries technology, sir.
+0108|142|**remove** Well, it would seem you've made quite the impression on me... just remind me to never mention to my shrink that I talk to myself...
+0109|15|**remove** Who?
+0110|47|**remove** Whoa, trying to give me whiplash?
+0111|56|**remove** Wow, another party?  Why wasn't I invited?
+0112|56|**remove** Yeah, yeah, and I'm the next Iron Man.
+0113|15|**remove** Yes.
+0114|72|**remove** Yinsen, where are you? I've opened the door. We can leave.
+0115|72|**remove** You are a vendor. Like man selling food on the street.
+0116|31|**remove** You have a gift.
+0117|63|**remove** You know, Stark, all warriors must be resourceful.
+0118|72|**remove** You should have stayed in your workshop, building your toys.
+0119|56|**remove** Your strategic insight amazes me, Rhodey.
+0120|40|**remove** Your suit is extraordinary.
+0121|56|**remove** Your weapons.  Destroyed.  Are you satisfied?
+0122|8|,
+0123|8|-
+0124|8|.
+0125|8|/
+0126|8|0
+0127|8|1
+0128|40|1 OUT OF 3 WEAPON CACHES DESTROYED.
+0129|8|2
+0130|40|2 OUT OF 3 WEAPON CACHES DESTROYED.
+0131|8|3
+0132|40|3 OUT OF 3 WEAPON CACHES DESTROYED.
+0133|8|4
+0134|8|5
+0135|8|6
+0136|8|7
+0137|8|8
+0138|8|9
+0139|8|;
+0140|8|A
+0141|97|A better magazine design allows a larger amount of guided missiles to be launched simultaneously.
+0142|119|A better propulsion system and a more aerodynamic fin sub-assembly make this missile more nimble than its predecessors.
+0143|126|A complete overhaul of the basic mechanics of the Heart sub-system allows for greater generation of energy when in the field. 
+0144|56|A larger magazine makes this great weapon even better.
+0145|47|A long time ago. Under different circumstances.
+0146|63|A minigun with a larger magazine, able to hold more bullets.
+0147|105|A new design for the base capacitor gives this version of the Repulsors and Unibeam a much greater punch.
+0148|135|A new switch design coupled with a better capacitor sub-assembly allow for a much faster charge up time in this version of the Unibeam.
+0149|63|A power surge should end this. Safeguard all internal conduits.
+0150|181|A special blend of titanium and adamantium makes the bullets used by this minigun both more accurate and more deadly. Can now deal damage to heavy targets, but not very efficiently.
+0151|15|AB DIRECTION
+0152|40|ACCOUNT MANAGERS, SALES OPERATIONS
+0153|24|ADDITIONAL ANIMATION
+0154|24|ADDITIONAL ILLUSTRATION
+0155|24|ADDITIONAL MANAGEMENT
+0156|40|ADDITIONAL MODELING AND TEXTURES
+0157|24|ADDITIONAL MUSIC
+0158|24|ADDITIONAL PRODUCTION
+0159|24|ADDITIONAL SOUND DESIGN
+0160|31|ADDITIONAL VISUAL EFFECTS
+0161|31|ADDITIONAL VOICE DIRECTION
+0162|15|AFGHAN SOLDIER
+0163|15|AFTERBURNER
+0164|24|AFTERBURNER MODE OFFLINE
+0165|24|AFTERBURNER MODE ONLINE
+0166|15|AIM PRESIDENT
+0167|15|AIM SOLDIER
+0168|56|AIM can't get their hands on that reactor, Tony.
+0169|195|AIM has been stealing your technology for years - and they're at it again. With a new factory in full production, AIM plans to build its own army of battlesuits. It's time to put a stop to this. 
+0170|143|AIM has kidnapped Pepper and holds her hostage at a research facility. You recognize the obvious trap, but only one option exists: Save Pepper.
+0171|40|AIM is definitely up to something...
+0172|47|AIM must be desperate to resort to this. 
+0173|15|AIM's done.
+0174|24|AIMING ASSISTANCE
+0175|15|AIMING STYLE
+0176|8|AMMO
+0177|15|ANIMATION
+0178|15|ANIMATORS
+0179|8|ARMOR
+0180|15|ARMOR SELECTION
+0181|24|ARMOR SYSTEM ONLINE
+0182|24|ARTISTIC DIRECTION
+0183|24|ASSISTANT PRODUCER
+0184|40|ASSISTANT PRODUCT MARKETING MANAGER
+0185|31|ASSISTANT STANDARDS COORDINATOR
+0186|24|ASSISTANT TEAM LEADS
+0187|24|ASSOCIATE LEGAL COUNSEL
+0188|24|ASSOCIATE PRODUCERS
+0189|8|AUDIO
+0190|15|AUDIO MANAGER
+0191|8|AUTOSAVE
+0192|15|Aaron Gallant
+0193|15|Aaron Wright
+0194|8|Accept
+0195|56|Activate my radiation shield. I'll close the casks.
+0196|15|Adam Burgess
+0197|15|Adam LaGattuta
+0198|8|Add
+0199|193|Advanced Idea Mechanics has been linked to the takeover of a remote Arctic nuclear facility. Investigate why Stark Industries' top buyer is involved in militarily seizing a Russian power plant.
+0200|117|Advanced Idea Mechanics.  If they're so advanced, why can't they build their own weapons without using my technology?
+0201|56|Advanced battle suit detected.  Titanium synthesis.
+0202|101|Advances to the energy management system allow for greater switching speed when energy is redirected.
+0203|24|Affirmative, sir.
+0204|24|Affirmative, sir. 
+0205|72|Affirmative, sir. Control panel for bay doors at front of fortress.
+0206|56|Affirmative, sir. There are several open casks inside.
+0207|15|Affirmative.
+0208|72|After the cannon fires, the capacitors will need time to recharge.
+0209|72|Again, Tony Stark? Do you really want to test the limits of your heart?
+0210|15|Aglaé Kounkou
+0211|40|Ah, just when it was getting good...
+0212|84|Ah, not my problem. I'm the idea guy. I let suits like Stane handle the day-to-day. 
+0213|72|Ah, you see?  The design works! They were idiots not to fund me!
+0214|24|Ahhh, why should I?
+0215|15|Akane Hiraoka
+0216|15|Alain Moreau
+0217|15|Alan Bird
+0218|24|Alan Warner-Grieve
+0219|15|Alejandro Gill 
+0220|15|Alex Finn
+0221|15|Alex Humphries
+0222|15|Alex Okita
+0223|15|Alexander Maw
+0224|24|Alexandre Bélanger
+0225|15|Alexandre Hétu
+0226|24|Alexandre Ouimet
+0227|24|Alexandru Dragutescu
+0228|15|Ali Hassan
+0229|15|Alice Grunstra
+0230|15|Alison Peat
+0231|15|Alistair Hatch
+0232|72|All Rights Reserved. International Copyright Secured. Used By Permission
+0233|56|All Rights Reserved. See www.havok.com for details.
+0234|31|All circuits are now disabled.
+0235|56|All power stations destroyed, sir.  Cannon now exposed.
+0236|47|All right, let's see what this suit can do.
+0237|24|All systems back online.
+0238|56|All those people...  You've condemned them to death!
+0239|63|All those people...  You've condemned them to death…
+0240|47|All weapon systems are now functional, sir.
+0241|15|Almond Perez
+0242|31|Alpha depot doors sealed, sir.
+0243|15|Amber Bowen
+0244|15|Ammo Box Found
+0245|24|Ammo Boxes Found
+0246|257|An EMP charge in the warhead allows for a large EMP blast centered around the point of impact, temporarily disabling any  mechanical enemies in the area. Note that  only the initial target gets hard damage, all other targets are simply disabled temporarily.
+0247|147|An auto-targeting system allows the Iron Man suit to automatically target enemies in its front arc, allowing its user to concentrate on navigation.
+0248|118|An upgraded ballistic computer array along with a new barrel shape allows for much greater range for this pulse rifle.
+0249|15|And Stane?
+0250|63|And the nuclear reactor on that ship has got it in spades.
+0251|63|And who's holding down the company fort while you're out there?
+0252|15|Andrew Coulson
+0253|15|Andrew Lee
+0254|15|Andrew Navarro
+0255|15|Andy Alamano
+0256|15|Anna Nguyen
+0257|15|Annabelle Dey
+0258|31|Annie-Catherine Valiquette
+0259|31|Another camp ahead, sir. 
+0260|40|Another missile ignition detected, sir.
+0261|15|Anthony Banks
+0262|24|Anthony Phillips
+0263|24|Anthony Williams 
+0264|24|Anti-Missile System
+0265|15|Antoine Carre 
+0266|24|Any sign of Stane?
+0267|40|Anyone in there? Apparently not...
+0268|15|Apostrophe
+0269|8|Apps
+0270|24|Are you lost, sir?
+0271|40|Are you scared, Tony? You should be.
+0272|63|Are you sure you wish to delete the corrupted save game data?
+0273|56|Are you sure you wish to delete this saved game?
+0274|56|Are you sure you wish to overwrite this saved game?
+0275|31|Are you sure you wish to save?
+0276|79|Are you sure you're up for this, Tony?  This isn't a game in some penny arcade.
+0277|24|Ares Pulse Rifle
+0278|24|Arnoud Tempelaere
+0279|40|As soon as I get into that engine room.
+0280|8|At
+0281|63|At destination, sir.  Systems scanned.  There may be a problem.
+0282|15|Atef Marzouki
+0283|56|Augh.  Stark!  It'll take more than this to stop me.
+0284|141|Automatically destroys missiles that are in close range to Iron Man, at a rate of 1 per second. This system consumes some energy when in use.
+0285|101|Autosave feature will be turned off. You can turn the autosave feature back on from the options menu.
+0286|15|Autosaving...
+0287|79|Avoid cannons if at all possible. Impact will cause immediate system failure.
+0288|8|Ax
+0289|8|B
+0290|8|BACK
+0291|8|BACKWARD
+0292|15|BALLISTICS
+0293|24|BATTLE ZONE ENTERED
+0294|63|BEACONS WILL ONLY BE REMOVED IF GONE THROUGH IN FLIGHT MODE.
+0295|8|BONUS
+0296|15|BORIS BULLSKI
+0297|15|BRAND MANAGER
+0298|56|BREAK THE FIRST LINE OF DEFENSE OUTSIDE THE SHIP.
+0299|15|BRIGHTNESS
+0300|24|BRING DOWN STANE.
+0301|15|BRUNO HORGAN
+0302|8|BULLSKI
+0303|31|BUSINESS AND LEGAL AFFAIRS
+0304|8|Back
+0305|15|Back to Menu
+0306|15|Backslash
+0307|24|Backup system activated.
+0308|24|Ballistic - Gatling Gun
+0309|24|Ballistic - Pulse
+0310|15|Barry Madani
+0311|40|Base is discharging active mines, sir.
+0312|15|Battlesuit
+0313|24|Battlesuit Factory
+0314|47|Because power sources are what AIM is after.
+0315|15|Beejey Enriquez
+0316|15|Belinda Heywood
+0317|24|Ben Chalmers-Stevens
+0318|8|Ben Hunt
+0319|15|Ben Orser
+0320|15|Benjamen Wu
+0321|15|Benoit Dupuis
+0322|24|Bernard De la Torre
+0323|24|Bernardo Jauregui
+0324|31|Beta depot doors sealed, sir.
+0325|24|Black Point Studios
+0326|15|Blindlight
+0327|24|Bloodhound 2.0 Missiles
+0328|24|Bloodhound Missiles
+0329|15|Boris Shapiro
+0330|79|Breathe, Stark. If your heart fails, concentrate and you will restart it.
+0331|15|Brian Eby
+0332|24|Bring down Stane.
+0333|93|Bruno Horgan. I'd recognize a Horgan design anywhere.  Sloppy and inefficient, but effective.
+0334|15|Bryn Roberts
+0335|72|Bullski's launching an attack on Stark Indust...well... on me, actually.
+0336|15|Burke Revet  
+0337|15|By Attack Type
+0338|24|By Type of Enemy
+0339|145|By bypassing the thermal regulator and feeding the energy directly into the Unibeam, a greater range is achieved with this version of the weapon.
+0340|161|By cutting Iron Man's thrusters when high enough, the Iron Man suit will drop to the ground, creating a small shockwave capable of incapacitating nearby enemies.
+0341|15|Byron Evora 
+0342|8|C
+0343|63|C company, move right.  Get moving, boys!  Take him down. 
+0344|72|C'mon, man. Don't give up. You're the only one that can stop this. 
+0345|24|C4 has detonated, sir.
+0346|8|CAMERA
+0347|24|CAMERA SENSITIVITY
+0348|31|CANNON SHIELD ALPHA DISABLED.
+0349|31|CANNON SHIELD BETA DISABLED.
+0350|31|CANNON SHIELD DELTA DISABLED.
+0351|31|CANNON SHIELD GAMMA DISABLED.
+0352|24|CASTING DIRECTOR
+0353|8|CEO
+0354|8|CEO 
+0355|15|CHANGE KEY?
+0356|15|CHANGE KEYBOARD
+0357|31|CHANNEL MARKETING MANAGERS
+0358|24|CHIEF OPERATING OFFICER
+0359|24|CINEMATICS DIRECTOR
+0360|24|CINEMATICS PRODUCTION
+0361|24|CINEMATICS WRITER 
+0362|8|CLASSIC
+0363|31|CLOSE THE ALPHA DEPOT DOORS.
+0364|31|CLOSE THE BETA DEPOT DOORS.
+0365|79|COLLAPSE THE ENTRYWAY TO DIVERT THE WEAPON TRANSPORT FROM ITS MAIN ROUTE.
+0366|24|COMBAT STATISTICS
+0367|24|COMIC BOOK TIN CAN
+0368|24|COMMUNITY MANAGER
+0369|31|COMPLETE THE WEAPON TRAINING.
+0370|40|COMPLETED:\n HOVER THROUGH THE BEACONS.
+0371|63|COMPLETED:\nBREAK THE FIRST LINE OF DEFENSE OUTSIDE THE SHIP.
+0372|31|COMPLETED:\nBRING DOWN STANE.
+0373|40|COMPLETED:\nCLOSE THE ALPHA DEPOT DOORS.
+0374|40|COMPLETED:\nCLOSE THE BETA DEPOT DOORS.
+0375|84|COMPLETED:\nCOLLAPSE THE ENTRYWAY TO DIVERT THE WEAPON TRANSPORT FROM ITS MAIN ROUTE.
+0376|40|COMPLETED:\nCOMMAND CENTER REACHED.
+0377|40|COMPLETED:\nCOMPLETE THE WEAPON TRAINING.
+0378|31|COMPLETED:\nDEFEAT HORGAN.
+0379|40|COMPLETED:\nDEFEAT THE STOLEN HELICOPTER.
+0380|47|COMPLETED:\nDEFEAT TIN CAN ARMOR REPLICAS.
+0381|31|COMPLETED:\nDEFEAT TITANIUM MAN.
+0382|40|COMPLETED:\nDEFEATED TITANIUM MAN.
+0383|31|COMPLETED:\nDEFUSE C4 CHARGES.
+0384|47|COMPLETED:\nDESTROY AIM COMPUTER MAINFRAME.
+0385|63|COMPLETED:\nDESTROY THE BLAST DOOR SHIELDING THE MAIN DOOR.
+0386|40|COMPLETED:\nDESTROY THE CARGO TRAIN.
+0387|40|COMPLETED:\nDESTROY THE CONTROL BUNKERS.
+0388|40|COMPLETED:\nDESTROY THE CONTROL CENTER.
+0389|72|COMPLETED:\nDESTROY THE CRATES CONTAINING THE PARTS OF THE FIRST REACTOR.
+0390|40|COMPLETED:\nDESTROY THE DREADNOUGHT.
+0391|40|COMPLETED:\nDESTROY THE FLYING FORTRESS.
+0392|56|COMPLETED:\nDESTROY THE LAST OF THE WEAPON CRATES.
+0393|40|COMPLETED:\nDESTROY THE MAIN EMITTER.
+0394|40|COMPLETED:\nDESTROY THE PROTON CANNON.
+0395|40|COMPLETED:\nDESTROY THE WEAPON CACHES.
+0396|40|COMPLETED:\nDESTROY THE WEAPON TRANSPORT
+0397|63|COMPLETED:\nDESTROY WEAPON CACHES WITHOUT HARMING ANY CIVILIANS.
+0398|63|COMPLETED:\nDISABLE SURGE PROTECTION CIRCUITS ON THE 4 REACTORS.
+0399|47|COMPLETED:\nDISABLE THE EAST POWER FACILITY.
+0400|40|COMPLETED:\nDISABLE THE EMP EMITTERS.
+0401|47|COMPLETED:\nDISABLE THE NORTH POWER FACILITY.
+0402|47|COMPLETED:\nDISABLE THE WEST POWER FACILITY.
+0403|56|COMPLETED:\nDISRUPT MAGGIA'S OPERATIONS IN THE REGION.
+0404|40|COMPLETED:\nENGAGE THE MERCENARIES.
+0405|40|COMPLETED:\nESCAPE FROM CAPTIVITY.
+0406|56|COMPLETED:\nFIND A WAY TO DISABLE THE MAIN CANNONS.
+0407|47|COMPLETED:\nFIND OUT WHAT MAGGIA IS UP TO.
+0408|79|COMPLETED:\nFIND OUT WHO IS BEHIND THE THEFT OF THE PROTOTYPE AIRCRAFT CARRIER.
+0409|56|COMPLETED:\nFIND THE AREA WHERE PEPPER IS BEING HELD.
+0410|40|COMPLETED:\nFLEE FROM YOUR PRISON CELL.
+0411|56|COMPLETED:\nFLY THROUGH BEACONS USING AFTERBURNER MODE.
+0412|63|COMPLETED:\nFOLLOW THE WEAPON TRANSPORT WITHOUT DESTROYING IT.
+0413|56|COMPLETED:\nFORCE OPEN THE MAIN DOOR OF THE MANSION.
+0414|47|COMPLETED:\nFREE-FALL TO PERFORM FLOOR PUNCH.
+0415|31|COMPLETED:\nFROST DEFEATED.
+0416|79|COMPLETED:\nGAIN ACCESS TO THE MAIN ENGINE CONSOLE AND CREATE A POWER SURGE.
+0417|47|COMPLETED:\nHACK COMPUTER TO GAIN INFORMATION.
+0418|40|COMPLETED:\nINFILTRATE THE MILITARY BASE.
+0419|40|COMPLETED:\nLAST WASTE DEPOT IS SECURED.
+0420|47|COMPLETED:\nLOCATE THE SOURCE OF THE SIGNAL.
+0421|31|COMPLETED:\nLOWER LEVEL REACHED.
+0422|47|COMPLETED:\nMAKE YOUR WAY THROUGH THE CAVERNS.
+0423|47|COMPLETED:\nOPEN THE HATCH OF THE CARGO BAY.
+0424|40|COMPLETED:\nOPEN THE LOADING BAY DOORS.
+0425|40|COMPLETED:\nOPEN THE TAINTER GATE.
+0426|56|COMPLETED:\nPREVENT AIM FROM DESTROYING THE MAIN LAB.
+0427|56|COMPLETED:\nPREVENT MISSILES FROM BEING LAUNCHED.
+0428|72|COMPLETED:\nPREVENT THE MISSILES FROM DESTROYING THE MAIN COMPLEX.
+0429|72|COMPLETED:\nPREVENT THE RUSSIANS FROM LEAVING WITH THE SECOND REACTOR.
+0430|79|COMPLETED:\nPROCEED FURTHER DOWN TO INVESTIGATE THE PURPOSE OF THE FACILITY.
+0431|40|COMPLETED:\nREACH CENTRAL DATA STORAGE.
+0432|63|COMPLETED:\nREACH THE VILLAGE WHERE THE WEAPON TRANSPORT IS.
+0433|40|COMPLETED:\nRECOVER STOLEN BLUEPRINTS.
+0434|79|COMPLETED:\nRESCUE THE COMMAND CREW BEING HELD CAPTIVE INSIDE THE CARGO BAY.
+0435|24|COMPLETED:\nSAVE PEPPER.
+0436|47|COMPLETED:\nSEAL THE OPEN CASKS IN ALPHA DEPOT.
+0437|47|COMPLETED:\nSEAL THE OPEN CASKS IN BETA DEPOT.
+0438|56|COMPLETED:\nSECURE ALPHA AND BETA NUCLEAR WASTE DEPOTS.
+0439|63|COMPLETED:\nSECURE ALPHA WASTE DEPOT. NOW SECURE BETA DEPOT.
+0440|63|COMPLETED:\nSECURE BETA WASTE DEPOT. NOW SECURE ALPHA DEPOT.
+0441|56|COMPLETED:\nSTOP THE THEFT OF RADIOACTIVE MATERIAL.
+0442|40|COMPLETED:\nTEST THE NEW IRON MAN SUIT.
+0443|40|COMPLETED: \nDEFEAT MARC SCARLOTTI.
+0444|40|COMPLETED: \nDEFEAT TITANIUM MAN.
+0445|63|COMPLETED: DESTROY MINES BEFORE THEY REACH CIVILIAN TARGETS
+0446|15|CONCEPT ART
+0447|24|CONFIGURATION MANAGER
+0448|24|CONFIGURE KEYBOARD
+0449|31|CONSUMER RESEARCH ANALYST
+0450|24|CONTEXTUAL ACTION
+0451|8|CONTINUE
+0452|15|CONTROL SCHEME
+0453|15|CONTROL SETTING
+0454|15|CONTROLLER
+0455|31|COORDINATOR, SALES OPERATIONS
+0456|24|CRATES DESTROYED
+0457|24|CREATIVE DIRECTOR
+0458|24|CREATIVE SERVICES
+0459|40|CREATIVE SERVICES PRODUCTION SPECIALIST
+0460|8|CREDITS
+0461|8|CRUISE
+0462|8|CTO
+0463|24|CURRENT AMMO LOW
+0464|24|Camp detected, sir.
+0465|8|Cancel
+0466|100|Cannon shield draws power from three power stations. I'd advise that you target those stations, sir.
+0467|24|Cannons destroyed, sir.
+0468|8|Capital
+0469|72|Careful, Stark.  The reactor is unstable.  Could pop at any time.
+0470|47|Careful. Any casualties, I can't protect you.
+0471|24|Cari Hantsbarger
+0472|15|Carl Francis 
+0473|15|Caroline Cyr
+0474|15|Caroline Searle
+0475|92|Casks have been sealed. Radiation still in vicinity. Close depot doors to contain radiation.
+0476|15|Cassandra Legro
+0477|8|Catch.
+0478|15|Catherine Sheu
+0479|63|Celebrity Acquisition, Casting and VO Production provided by
+0480|15|Chafye Nemri
+0481|47|Challenges Completed! New Unlockables available
+0482|191|Changing the base polarity of the Repulsors and Unibeam just before it exits the firing chamber helps reduce the air friction on it, therefore allowing them to reach much further than before.
+0483|24|Charles Scibetta
+0484|15|Charlie Davis
+0485|47|Charlie TwoZero, come again, You did not read.
+0486|40|Charlie TwoZero, come back around...
+0487|31|Checking available free space.
+0488|15|Chris Arthur
+0489|15|Chris Baker
+0490|15|Chris Rilles
+0491|24|Christian Bailey
+0492|24|Christine Letheby
+0493|24|Christophe Gomez
+0494|15|Circumflex
+0495|143|Cobbled together from available parts, the means of your escape is finally complete. Defeat your captors and clear a safe path out of the area.
+0496|24|Come here, Tony.
+0497|40|Come in, Stark. Can you hear me?
+0498|40|Come on, Whitney, show yourself.
+0499|63|Come on, man! The whole thing is going to blow any second now!
+0500|47|Come on. That's no way to treat a friend.
+0501|8|Confirm
+0502|63|Congratulations, Tony. You've destroyed your father's company.
+0503|24|Connection established.
+0504|72|Console on far wall, sir.  It likely controls the security fields.
+0505|24|Contact lost, sir.
+0506|24|Contextual Action
+0507|8|Continue
+0508|24|Continue without loading
+0509|24|Continue without saving
+0510|79|Control room on lowest level, sir. 200 feet down. Suggest taking the tunnel.
+0511|8|Convert
+0512|72|Cool. Can't wait to blow them into a million pieces. Let's find 'em.
+0513|24|Copy that, Rhodey.
+0514|47|Countdown to missile launch almost complete. 
+0515|24|Course not.  Back to it.
+0516|24|Courtenay Taylor
+0517|8|Covers
+0518|56|Crap. Jarvis, can you get me probable trajectories?
+0519|40|Crate destroyed.  One remaining.
+0520|79|Crate destroyed.  Two remaining. Sir, the tunnel may lead to another camp.
+0521|47|Crates Destroyed! New Unlockables available
+0522|24|Create save game data
+0523|72|Creates a larger shockwave when Iron Man drops from a greater altitude.
+0524|126|Creates electro-magnetic fields around Iron Man's fists, thereby increasing the amount of damage done by hand-to-hand attacks.
+0525|24|Creating save game data.
+0526|15|Crystal Edwards
+0527|40|Cut the crap, Tony, look at that thing!
+0528|15|Cybel Fournier
+0529|24|Cynthia Billington
+0530|15|Cédric Michéa
+0531|8|D
+0532|8|DAMAGE
+0533|8|DASH
+0534|15|DEFAULT ARMOR
+0535|15|DEFEAT FROST.
+0536|15|DEFEAT HORGAN.
+0537|24|DEFEAT MARC SCARLOTTI.
+0538|31|DEFEAT THE STOLEN HELICOPTER.
+0539|31|DEFEAT TIN CAN ARMOR REPLICAS.
+0540|24|DEFEAT TITANIUM MAN.
+0541|24|DEFUSE C4 CHARGES.
+0542|31|DESTROY AIM COMPUTER MAINFRAME.
+0543|56|DESTROY MINES BEFORE THEY REACH CIVILIAN TARGETS.
+0544|31|DESTROY THE BATTLESUIT FACTORY.
+0545|47|DESTROY THE BLAST DOOR SHIELDING THE MAIN DOOR.
+0546|24|DESTROY THE CARGO TRAIN.
+0547|31|DESTROY THE CONTROL BUNKERS.
+0548|31|DESTROY THE CONTROL CENTER.
+0549|63|DESTROY THE CRATES CONTAINING THE PARTS OF THE FIRST REACTOR.
+0550|24|DESTROY THE DREADNOUGHT.
+0551|31|DESTROY THE FLYING FORTRESS.
+0552|40|DESTROY THE LAST OF THE WEAPON CRATES.
+0553|31|DESTROY THE MAIN EMITTER.
+0554|31|DESTROY THE PROTON CANNON.
+0555|56|DESTROY THE WEAPON CACHES WITHOUT HARMING ANY CIVILIANS.
+0556|31|DESTROY THE WEAPON CACHES.
+0557|31|DESTROY THE WEAPON TRANSPORT
+0558|24|DEVELOPMENT DIRECTOR
+0559|31|DEVELOPMENT OPERATIONS DIRECTOR
+0560|31|DIRECTOR OF CHANNEL MARKETING
+0561|31|DIRECTOR OF EUROPEAN MARKETING
+0562|24|DIRECTOR OF OPERATIONS
+0563|40|DIRECTOR, ARTISTS AND REPERTOIRE
+0564|31|DIRECTOR, PUBLIC RELATIONS
+0565|56|DISABLE SURGE PROTECTION CIRCUITS ON THE 4 REACTORS.
+0566|40|DISABLE THE EAST POWER FACILITY.
+0567|31|DISABLE THE EMP EMITTERS.
+0568|40|DISABLE THE NORTH POWER FACILITY.
+0569|40|DISABLE THE WEST POWER FACILITY.
+0570|47|DISRUPT MAGGIA'S OPERATIONS IN THE REGION.
+0571|31|DO NOT LEAVE THE BATTLE ZONE
+0572|31|DO YOU REALLY WANT TO QUIT?
+0573|72|DO YOU REALLY WANT TO QUIT?\nWARNING: ALL UNSAVED PROGRESS WILL BE LOST
+0574|24|DUPLICATE KEY FOUND
+0575|8|Damage
+0576|63|Damage level critical. Manual Heart System reboot activated.
+0577|72|Damage taken too great. Activating manual Heart System override.
+0578|8|Dammit!
+0579|24|Dammit, Whitney!
+0580|31|Dammit, Whitney…
+0581|24|Dammit, where'd he go?
+0582|15|Damn I'm good.
+0583|24|Damn, nice guns.
+0584|24|Damn.  I'm on it.
+0585|15|Dan O'Callaghan
+0586|15|Dan Pangelina
+0587|15|Dan Pettit
+0588|15|Daniel Monroe
+0589|15|Daniel Perron
+0590|15|Darryl Purdy
+0591|72|Data has changed on Memory Card (8MB)(for PlayStationĠ2).
+0592|63|Data has changed on Memory Card (8MB)(for PlayStation谠2).
+0593|40|Data has changed on your hard disk.
+0594|72|Data has changed on your hard disk.\n\nOverwrite previous Iron Man data?
+0595|15|Dave Cobb
+0596|15|Dave Lieber
+0597|15|David Allen
+0598|15|David Corless
+0599|15|David Gordillo
+0600|15|David Gosman 
+0601|15|David Horachek
+0602|15|David Maisel
+0603|15|David Prenoveau
+0604|15|David Sasson
+0605|15|David Séguin
+0606|15|David Tardif
+0607|15|David Wood
+0608|24|Dawn Hershey, C.S.A.
+0609|8|Decimal
+0610|15|Default NPC
+0611|15|Define crazy.
+0612|8|Delete
+0613|24|Delete corrupted data
+0614|40|Delete failed! Please try again.
+0615|24|Delete successful!
+0616|40|Deleting corrupted save game data.
+0617|15|Deleting data.
+0618|24|Demetrius Griffin
+0619|15|Derek Carlson
+0620|15|Derek Nansen
+0621|15|Derrek Peel
+0622|94|Designed for customization, the Mark III armor can be equipped with a variety of enhancements.
+0623|31|Destroy the Battlesuit Factory.
+0624|31|Destroy the Flying Fortress.
+0625|31|Destroy the Proton Cannon.
+0626|31|Destroy the weapon caches.
+0627|113|Detecting increase in radiation levels,  close to critical. Recommend protecting any remaining containment units.
+0628|118|Detecting signal in close proximity. Unable to pinpoint; movement erratic. You will have to physically locate it, sir.
+0629|8|Deutsch
+0630|47|Developed by Artificial Mind and Movement
+0631|8|Did it.
+0632|47|Did you complete the analysis of the cannon?
+0633|24|Dimitri Diatchenko
+0634|47|Disrupt Maggia's operation in the region.
+0635|8|Divide
+0636|8|Do it.
+0637|198|Do not be alarmed. You are safe. I have taken control of the electrical activity inside your mind. Any resistance will result in permanent damage. Just do as I say, and everything will be all right.
+0638|40|Doesn't matter. I'll be there soon.
+0639|15|Dominique Mahé
+0640|8|Don Mesa
+0641|40|Don't be ridiculous! This suit is mine.
+0642|40|Don't blame ME for this, Obadiah.
+0643|24|Don't force my hand.
+0644|15|Don't leave me!
+0645|31|Don't lie to me. How many?!
+0646|40|Don't lose 'em, Tony. Only one chance.
+0647|31|Don't touch the reactors. 
+0648|72|Don't worry about her. Think of yourself. It's what you're best at.
+0649|31|Don't worry, you're in my will.
+0650|15|Donald Gauthier
+0651|8|Done
+0652|8|Down
+0653|72|Download all the information you can and let's say hello to Maggia.
+0654|8|Drone
+0655|15|Dwayne Elahie
+0656|8|E
+0657|8|EASY
+0658|56|EMP transmitters destroyed. Systems fully operational.
+0659|31|EMP... Any idea of the range?
+0660|8|EMPTY
+0661|24|ENEMY DESTROYED 1/11
+0662|24|ENEMY DESTROYED 10/11
+0663|24|ENEMY DESTROYED 11/11
+0664|24|ENEMY DESTROYED 12/11
+0665|24|ENEMY DESTROYED 2/11
+0666|24|ENEMY DESTROYED 3/11
+0667|24|ENEMY DESTROYED 4/11
+0668|24|ENEMY DESTROYED 5/11
+0669|24|ENEMY DESTROYED 6/11
+0670|24|ENEMY DESTROYED 7/11
+0671|24|ENEMY DESTROYED 8/11
+0672|24|ENEMY DESTROYED 9/11
+0673|24|ENERGY LEVELS ARE FULL
+0674|24|ENGAGE THE MERCENARIES.
+0675|15|ENGINEER 1
+0676|15|ENGINEERS
+0677|24|ESCAPE FROM CAPTIVITY.
+0678|15|EUROPEAN PR
+0679|8|EVEN
+0680|8|EVEN 
+0681|31|EXECUTIVE PRODUCER/PRESIDENT
+0682|24|EXITING BATTLE ZONE
+0683|15|EXPLOSIVES
+0684|24|EXTRA SPECIAL THANKS
+0685|24|Ebenezer Ken-Lewis
+0686|15|Ed Bostock
+0687|15|Eduardo Camacho
+0688|15|Elaweed Suliman
+0689|15|Electro Punch
+0690|8|Empty
+0691|8|End
+0692|8|Enemies
+0693|15|Enemies Killed
+0694|40|Enemies Killed with Special Attack
+0695|24|Enemies ahead, sir.
+0696|72|Enemy transmission detected.  Reinforcements are arriving for Bullski.
+0697|31|Enemy units detected, sir.
+0698|8|Energy
+0699|24|Energy Generator
+0700|8|English
+0701|40|Enough of this nonsense.  You die.  Now.
+0702|15|Environment 1
+0703|15|Environment 2
+0704|15|Environment 3
+0705|15|Environment 4
+0706|8|Equals
+0707|24|Eric Bellefeuille
+0708|15|Eric Benson
+0709|15|Erica Mason
+0710|15|Erich Rigling
+0711|15|Erik Strom
+0712|8|Escape
+0713|24|Escape from captivity.
+0714|8|Español
+0715|147|Especially now that I've got the ultimate power source. I mean, my designs were great before, but NOW, with this heart, forget it. I'm unstoppable.
+0716|15|Etsuko Sudo  
+0717|56|Every journey starts with a single step, Stark. Ready?
+0718|15|Evrim Akyilmaz
+0719|15|Example TRC
+0720|24|Excelsior 2.0 Rockets
+0721|24|Excelsior Rockets 
+0722|31|Exiting combat zone, sir.
+0723|24|Explosive - Missiles
+0724|24|Explosive - Rockets
+0725|31|Extreme measures. As usual.
+0726|8|F
+0727|8|F1
+0728|8|F10
+0729|8|F11
+0730|8|F12
+0731|8|F13
+0732|8|F14
+0733|8|F15
+0734|8|F2
+0735|8|F3
+0736|8|F4
+0737|8|F5
+0738|8|F6
+0739|8|F7
+0740|8|F8
+0741|8|F9
+0742|79|FAILED:\nPREVENT MISSILES FROM BEING LAUNCHED TO AVOID CIVILIAN CASUALTIES.
+0743|8|FAILURE
+0744|40|FIND A WAY TO DISABLE THE MAIN CANNONS.
+0745|56|FIND AND DESTROY ALL THE STARK INDUSTRIES WEAPON CRATES.
+0746|31|FIND OUT WHAT MAGGIA IS UP TO.
+0747|72|FIND OUT WHO IS BEHIND THE THEFT OF THE PROTOTYPE AIRCRAFT CARRIER.
+0748|47|FIND THE AREA WHERE PEPPER IS BEING HELD.
+0749|8|FIRE
+0750|8|FIXED
+0751|31|FLEE FROM YOUR PRISON CELL.
+0752|8|FLICK
+0753|47|FLY THROUGH BEACONS USING AFTERBURNER MODE.
+0754|56|FOLLOW THE WEAPON TRANSPORT WITHOUT DESTROYING IT.
+0755|40|FORCE OPEN THE MAIN DOOR OF THE MANSION.
+0756|40|FREE-FALL TO PERFORM FLOOR PUNCH.
+0757|8|FREEFALL
+0758|8|FX
+0759|8|FX LEAD
+0760|31|Fabien Charrette-Castagnier
+0761|24|Failsafe activated.
+0762|40|Failure averted. Condition normal.
+0763|24|Family and friends!
+0764|31|Family and friends…
+0765|24|Fastest Completion Time
+0766|15|Fatal error!
+0767|15|Favorite Weapon
+0768|15|Fight Back
+0769|31|Files secured and uploaded.
+0770|15|Find Obadiah.
+0771|15|Find him.
+0772|31|Find out what Maggia is up to.
+0773|72|Find out who is behind the theft of the prototype aircraft carrier.
+0774|40|Finding no trace of convoy, sir.  
+0775|63|Fire-and-forget missiles, mainly for use against vehicles.
+0776|15|First Flight
+0777|47|First crate ahead, sir. Stark technology.
+0778|106|First our stockpiles, then our factories.  Now our home?  You're ruining us.  I won't protect you anymore.
+0779|15|Flamethrower
+0780|24|Flight thrusters online.
+0781|15|Floor Punch
+0782|15|Flying Fortress
+0783|40|For God's sake, Obadiah, it's Pepper.
+0784|132|Force shield is impenetrable, sir.  Cannon shield draws power from three power stations. Suggest destruction of power stations, sir.
+0785|40|Formatting "save game" disk space.
+0786|24|Francois-Alain Dolbec
+0787|15|Frank Chiechi
+0788|8|Français
+0789|24|François Laperrière
+0790|40|François-Sébastien Trudel Benoit
+0791|15|Fred Tatasciore
+0792|15|Frozen Ship
+0793|24|Frédéric Ouellet
+0794|15|Frédéric Pageau
+0795|24|Frédéric Poirier
+0796|40|Funny, you caught me on my way out.
+0797|8|G
+0798|72|GAIN ACCESS TO THE MAIN ENGINE CONSOLE AND CREATE A POWER SURGE.
+0799|15|GAME DESIGNERS
+0800|15|GAME DIRECTOR
+0801|15|GAME EXECUTIVE
+0802|24|GAMEPLAY ANALYST
+0803|15|Gaaaaahh...
+0804|15|Gabriel Jones
+0805|15|Gabriel Paré
+0806|15|Gabriel Sanvido
+0807|24|Gabriella Agyemong
+0808|15|GameInstinct
+0809|15|Garret Thomson
+0810|15|Gary Dunn
+0811|15|Gary Knight 
+0812|15|Gary Symons
+0813|15|Gate is open.
+0814|15|Gavin Hammon
+0815|15|Gavin Kennedy
+0816|24|Geoffrey Nahashon
+0817|15|Gerson De Sousa
+0818|24|Get back here, Tony. 
+0819|24|Gian Maria Angelucci
+0820|24|Gillon Stephenson
+0821|15|Giuseppe Rizzo
+0822|40|Give up. Don't make me kill you.
+0823|15|Glenn Magala
+0824|15|Go ahead.
+0825|63|Go to the conference room. Stay there until you hear from me. 
+0826|40|Good timing.  We've just wrapped up.
+0827|40|Good to talk to you again, Scarlotti. 
+0828|85|Good! There's a design flaw in those shields that we never solved. They can overload.
+0829|56|Good. I work better alone anyway. Where's this armory?
+0830|47|Good. It's his JOB to be upset. Gotta run.
+0831|31|Good. Makes my job easier.
+0832|40|Good. Now I know where to find him.
+0833|8|Got it.
+0834|90|Got to admit, AIM does have some really nice stuff. Almost feel bad destroying it. Almost.
+0835|40|Gotcha. Jarvis, mark 'em, please.
+0836|40|Gotta be a way to reach it in here.
+0837|15|Grant Whitten
+0838|8|Grave
+0839|24|Gregory Fromenteau
+0840|101|Gun that fires an electrified bullet, which is capable of dealing more damage than a regular minigun.
+0841|8|H
+0842|40|HACK COMPUTER TO GAIN INFORMATION.
+0843|24|HALOGEN TECHNOLOGY TEAM
+0844|8|HARD
+0845|31|HARDWARE SUPPLY SPECIALISTS
+0846|31|HAZARD: ELECTROMAGNETIC AREA
+0847|40|HAZARD: EXCEEDING MAXIMUM SAFE ALTITUDE
+0848|24|HAZARD: RADIATION AREA
+0849|31|HEAD OF DEVELOPMENT SERVICES
+0850|31|HEAD OF EXTERNAL DEVELOPMENT
+0851|24|HEAD OF OPERATIONS
+0852|24|HEAD OF PRODUCTION
+0853|8|HOLD
+0854|8|HORGAN
+0855|8|HOVER
+0856|31|HOVER THROUGH THE BEACONS.
+0857|8|HOVER UP
+0858|24|HULK: THE BEAST WITHIN
+0859|8|Ha!
+0860|56|Had the crew bring it up here and let it freeze in.
+0861|24|Hades LC Pulse Rifle
+0862|72|He'd be right here with me, fighting you with everything he's got.
+0863|72|He's disappeared. Took the Stark jet. There's no recorded flight plan.
+0864|24|He's gone, Tony.
+0865|40|He's not going to do a damn thing.
+0866|47|Heart System failure. Manual reboot activated.
+0867|24|Heart System is go.
+0868|72|Heart and mind, Stark. But be careful. Push too far, you will die.
+0869|63|Heart monitoring system operational, sir.  All systems ready.
+0870|24|Heather Lucchetti
+0871|15|Helen Kang
+0872|15|Helicopter
+0873|15|Hello, Tony.
+0874|15|Henry Fong
+0875|15|Here we go...
+0876|24|Hermes LR Pulse Rifle
+0877|40|Hey Tony, you see military hardware?
+0878|166|Hey! Take it easy. I'm an engineer, all right? Not their dad. People can take care of themselves. And I'm doing something important right now, so if you DON'T mind...
+0879|40|Hey, I'm Tony Stark. Nothing stops me.
+0880|86|Hey, Tony, you got me. Be careful, we're seeing an unknown heat signature on our scans
+0881|72|Hey, man, I don't know... But I do know you're doing the right thing.
+0882|40|Hey.  That kinda looks like my suit.
+0883|15|Hiroki Saito
+0884|15|Hitoshi Okuno
+0885|72|Hold on.  Have your weapons always been limited by the power supply?
+0886|8|Home
+0887|15|Home Front
+0888|40|Hope these doors aren't frozen solid.
+0889|56|Hope you're wearing your safety belt in there, Tony. 
+0890|47|Horgan attempting to blow up power source, sir.
+0891|40|Horgan's technology.  Microwave.
+0892|31|Horgan, this has to stop.
+0893|24|Horgan.  You are insane.
+0894|114|Hover thrusters online.  Placing markers for mobility testing, sir.  Please enter the ground beacon when finished.
+0895|40|How do you know what AIM has been doing?
+0896|24|How does it feel, Stane?
+0897|31|How many casualties, Rhodey?
+0898|15|Hugo Desmeules
+0899|15|Humberto Santos
+0900|24|Hurry! Open the door! 
+0901|8|I
+0902|47|I believe it; they must have spent a fortune.
+0903|63|I can't believe you're working with these lowlifes, Scarlotti.
+0904|56|I could make a hell of a shockwave, if I drop from here.
+0905|79|I don't get it. Why kidnap me? They obviously know how to get my weapons.
+0906|15|I don't know.
+0907|40|I don't know.  I'm calling the police.
+0908|56|I don't know. But I can guess. They need power sources.
+0909|88|I found something in the data.  The battle suits are controlled from a central location.
+0910|63|I gotta admit, Tony. You got some nice hardware in that suit.
+0911|40|I guess I'd be afraid of me too.
+0912|31|I have Obadiah on the line.
+0913|79|I have decoded the Maggia command frequency, sir.  Shall I relay a feed to you?
+0914|15|I have no idea.
+0915|47|I have to find Pepper. You're SURE she's here?
+0916|31|I have to time this just right.
+0917|72|I hope so. I don't want to be remembered as a merchant of death.
+0918|40|I knew I was too powerful for you!
+0919|47|I know a lot of things, Tony. More than you.
+0920|15|I know, Jarvis.
+0921|8|I know.
+0922|31|I know.  I sold it to you.
+0923|31|I made a promise to a friend. 
+0924|31|I need to get past that shield.
+0925|15|I screwed up.
+0926|40|I see a gate at the bottom of the dam.
+0927|47|I see choppers, Rhodey. Tell me that's you.
+0928|15|I see it. 
+0929|99|I want terminal velocity, Jarvis. We're going to drop this suit straight down and see what happens.
+0930|31|I'd better be careful then.
+0931|24|I'll be careful.
+0932|24|I'll be right there.
+0933|79|I'll explain everything. Just, you know, stop shooting at me, all right? 
+0934|15|I'll find 'em.
+0935|40|I'll get him later. First things first.
+0936|40|I'll take care of this. You find Stane.
+0937|24|I'll try, Jarvis.
+0938|31|I'm bringing Pepper home.
+0939|31|I'm fine.  Just be careful, OK?
+0940|72|I'm gonna keep you the hell away from my men.  That's what I'll do.
+0941|47|I'm not done, Rhodey. I'm just getting started.
+0942|47|I'm not going anywhere. Are you all right?
+0943|79|I'm not going to fight US troops. Patch me through to their command center.
+0944|80|I'm not leaving this place until I've destroyed every Stark weapon they've got. 
+0945|15|I'm on it.
+0946|31|I'm only getting voice mail.
+0947|40|I'm sorry, sir, are you talking to me?
+0948|24|I'm sorry, what?
+0949|40|I'm sorry. Did you just say something?
+0950|40|I'm sorry. Is somebody talking to me?
+0951|56|I'm still here, Tony, but the place is falling apart!
+0952|79|I've found the base entrance.  I'll be inside soon. After I take out the trash.
+0953|15|I've got you.
+0954|47|I've lost contact with Mr. Scarlotti, sir.
+0955|104|I've told the soldiers to lay low while you take care of business. They'll open up the main cargo doors.
+0956|15|ILLUSTRATION
+0957|15|INCOMING... 
+0958|31|INFILTRATE THE MILITARY BASE.
+0959|15|INFORMANT
+0960|24|INITIAL GAME CONCEPT
+0961|31|INTERACTIVE CONTENT COORDINATOR
+0962|31|INTERNATIONAL BRAND MANAGER
+0963|15|INTERVIEWS
+0964|40|INVENTORY AND MATERIALS COORDINATOR
+0965|15|INVERT CAMERA
+0966|15|INVERT FLIGHT
+0967|24|INVERT HORIZONTAL
+0968|8|IRON MAN
+0969|24|IRON MAN - TRAILER 1
+0970|24|IRON MAN - TRAILER 2
+0971|63|IRON MAN uses Bink Video. © 1997-2008 by RAD Game Tools, Inc.
+0972|47|IRON MAN uses Havok. © 1999-2008 Havok.com Inc.
+0973|24|IRON MAN: UNMASKED
+0974|15|Ian Cormier
+0975|15|Ibrahim Bhatti
+0976|56|If anything happens to Pepper, I'll BURY these guys.
+0977|8|Ignore
+0978|15|Ilaria Pizzilli
+0979|56|Impressive. It's a shame I'm gonna have to blow it up
+0980|24|Improved Build-Up
+0981|24|Improved Damage Level
+0982|31|Improved Energy Generator
+0983|24|Improved Thermal Switch
+0984|150|Improving on the electrical charge allows for this weapon's bullets to deliver a non-fatal EMP blast, disabling mechanical enemies for a short period.
+0985|24|In process, sir.
+0986|72|Incoming missiles detected.  Missiles are targeting the main reactor.
+0987|72|Increases movement speed, both in hover mode and in flight mode.
+0988|56|Increases the regeneration rate of the Armor sub-system.
+0989|8|Insert
+0990|47|Insufficient free space on your hard disk.
+0991|63|Insufficient free space on your hard disk. Iron Man\nRetry?
+0992|8|Iron Man
+0993|79|Iron Man save file already exists.\n\nWould you like to overwrite existing data?
+0994|40|Iron Man uses an Autosave feature.
+0995|146|Iron Man's first iconic armor was finalized in "Tales of Suspense #66". It was the first suit to feature the trademark palm-mounted Repulsor Rays.
+0996|15|Island Meltdown
+0997|40|Isn't it easier to let me take control?
+0998|15|Istvan Tajnay
+0999|83|It appears these are  Maggia weapons, sir.  The transport is still in the vicinity.
+1000|56|It makes me sick to see Stark crates in this place.
+1001|102|It must be a gas guzzler, whatever the hell it is. You only use nuclear power when you REALLY need it.
+1002|24|It's AIM, isn't it?
+1003|15|It's Horgan.
+1004|47|It's a second rate knockoff, but still...
+1005|24|It's charged, Tony.
+1006|90|It's ironic, Tony. You rid the world of weapons, only to create the biggest weapon of all.
+1007|31|It's me out here, Rhodey! 
+1008|15|It's over.
+1009|8|Italiano
+1010|8|J
+1011|24|J. David Atherton
+1012|8|JARVIS
+1013|15|JIM RHODES
+1014|8|JT Petty
+1015|15|James Beaton
+1016|15|James Chew
+1017|15|James DeSousa
+1018|15|James Evans
+1019|15|Jamie Carpen
+1020|15|Jamie Harvey
+1021|15|Jamie Thomason
+1022|15|Jan Domke
+1023|15|Jana Haney
+1024|15|Jana Rubenstein
+1025|24|Jarvis! I know that guy!
+1026|171|Jarvis, I'm telling you, this suit is the greatest weapon I've ever designed. Stane could make a MINT with this one on the open market. Too bad for him. It's not for sale.
+1027|40|Jarvis, analyze for weak points.
+1028|47|Jarvis, end training program. This is real.
+1029|24|Jarvis, get me Horgan.
+1030|31|Jarvis, let's start with hover.
+1031|40|Jarvis, locate the main control room.
+1032|56|Jarvis, set up some targets so I can test my Repulsors. 
+1033|24|Jarvis. Analysis.
+1034|40|Jarvis. Could that really happen?
+1035|31|Jarvis. What's happening?
+1036|8|Jarvis?
+1037|24|Jasmine Lillywhite
+1038|15|Jason Thériault
+1039|24|Jason Wozencroft
+1040|15|Javon Frazier
+1041|24|Jean Baptiste Bagot
+1042|24|Jean-François Champagne
+1043|24|Jean-François Dufort
+1044|24|Jean-François Kenney
+1045|24|Jean-François Martin
+1046|24|Jean-Frédéric Vachon
+1047|24|Jean-Loup Lansac 
+1048|24|Jean-Martin Masse
+1049|24|Jean-Philippe Léveillé
+1050|24|Jean-Pierre Flayeux
+1051|8|Jeep
+1052|15|Jeff Hattem
+1053|15|Jeffrey Tseng
+1054|24|Jekaterina Sacharova
+1055|15|Jen Groeling
+1056|15|Jeremiah Wehler
+1057|15|Jeremy Caine
+1058|15|Jeremy Latcham
+1059|24|Jeremy Sonnet-Debard
+1060|15|Jesús Alvarez
+1061|15|Jez Sherlock
+1062|15|Jigar Patel
+1063|8|Jim Ward
+1064|15|Jim Woods 
+1065|15|Joanna Ralston
+1066|15|John Hegarty
+1067|15|John Nelson
+1068|15|John Stafford
+1069|15|John Whitmore
+1070|15|Johnson Tang
+1071|15|Jon Favreau
+1072|8|Jon Sell
+1073|15|Jonas Carvell
+1074|15|Jonathan Lalas
+1075|15|Joseph Geremia
+1076|24|Joshua M. Silverman
+1077|15|Joystick 1 - 0
+1078|15|Joystick 1 - 1
+1079|15|Joystick 1 - 10
+1080|15|Joystick 1 - 11
+1081|15|Joystick 1 - 2
+1082|15|Joystick 1 - 3
+1083|15|Joystick 1 - 4
+1084|15|Joystick 1 - 5
+1085|15|Joystick 1 - 6
+1086|15|Joystick 1 - 7
+1087|15|Joystick 1 - 8
+1088|15|Joystick 1 - 9
+1089|24|Joystick 1 - Down
+1090|24|Joystick 1 - Left
+1091|24|Joystick 1 - Right
+1092|15|Joystick 1 - Up
+1093|15|Joystick 2 - 0
+1094|15|Joystick 2 - 1
+1095|15|Joystick 2 - 10
+1096|15|Joystick 2 - 11
+1097|15|Joystick 2 - 2
+1098|15|Joystick 2 - 3
+1099|15|Joystick 2 - 4
+1100|15|Joystick 2 - 5
+1101|15|Joystick 2 - 6
+1102|15|Joystick 2 - 7
+1103|15|Joystick 2 - 8
+1104|15|Joystick 2 - 9
+1105|24|Joystick 2 - Down
+1106|24|Joystick 2 - Left
+1107|24|Joystick 2 - Right
+1108|15|Joystick 2 - Up
+1109|15|Julia Brown
+1110|15|Julian Mehlfeld
+1111|15|Julie Metior
+1112|15|Jun Nagaoka  
+1113|15|Junior Sison
+1114|31|Just out for a stroll, Rhodey.
+1115|56|Just the stuff that's kicking my ass. I'll let you know.
+1116|15|Justin Amore 
+1117|15|Justin Edwards
+1118|15|Justin Lambros
+1119|8|K
+1120|8|Kamikaze
+1121|8|Kana
+1122|8|Kanji
+1123|15|Kasim Rehman
+1124|24|Katharina Kiegler
+1125|15|Kathryn Walden
+1126|15|Kathy Nebel
+1127|15|Katrin Darolle
+1128|15|Kaveh Masrour
+1129|15|Keep trying.
+1130|15|Keith Alorro
+1131|15|Keith Arem 
+1132|15|Keith Geiser
+1133|15|Keith Gerhardt
+1134|15|Keith Parris
+1135|15|Kelly Robertson
+1136|15|Kerri Hamernick
+1137|15|Kerry Martyn
+1138|15|Kevin Feige
+1139|15|Kimberly Marlis
+1140|15|Kirk Henderson 
+1141|15|Kirsten Coleman
+1142|15|Kirsten Takama
+1143|15|Kyle Robertson
+1144|8|L
+1145|24|LANGUAGE QA COORDINATOR
+1146|24|LANGUAGE SENIOR TESTER
+1147|24|LANGUAGE TESTERS
+1148|15|LEAD ANIMATOR
+1149|15|LEAD ARTIST
+1150|15|LEAD DESIGNER
+1151|31|LEAD FACE ROBOT AND RIGGING
+1152|24|LEAD LEVEL DESIGN
+1153|15|LEAD MODELER
+1154|15|LEAD PROGRAMMER
+1155|8|LEAD TD
+1156|24|LEAD TECHNICAL ARTIST
+1157|8|LEFT
+1158|15|LEGAL COUNSEL
+1159|15|LEVEL COMPLETE
+1160|15|LEVEL DESIGNERS
+1161|15|LEVEL FAILED
+1162|24|LICENSING MANAGER
+1163|15|LOAD GAME
+1164|24|LOCALIZATION COORDINATOR
+1165|24|LOCALIZATION MANAGER
+1166|24|LOCALIZATION TEAM
+1167|40|LOCATE THE SOURCE OF THE SIGNAL.
+1168|15|LOCK ON TARGET
+1169|72|LOOKING DOWN WILL MAKE IRON MAN GO DOWNWARD, LOOKING UP WILL GO UPWARDS.
+1170|24|LOW ENERGY LEVEL: ARMOR
+1171|31|LOW ENERGY LEVEL: PROPULSION
+1172|31|LOW ENERGY LEVEL: WEAPONS
+1173|31|Laboratoires Bug-Tracker Inc.
+1174|8|Language
+1175|40|Lasers will cause significant damage.
+1176|15|Lauren Frazier
+1177|15|Laurent Sauvage
+1178|15|Laurie Mendez
+1179|47|Leave Tony.  Heh Heh, You're outnumbered.
+1180|15|Leave. Now.
+1181|8|Left
+1182|8|Left Alt
+1183|15|Left Bracket
+1184|15|Left Control
+1185|24|Left Mouse button
+1186|15|Left Shift
+1187|15|Left Windows
+1188|40|Let me guess. Nuclear radiation. 
+1189|31|Let's get 'em out of here.
+1190|24|Let's get it, then.
+1191|56|Let's go to the reactor, Tony. Pepper's waiting.
+1192|40|Let's see if they know how to use it.
+1193|24|Let's take a look.
+1194|15|Let's try it. 
+1195|85|Let's try routing energy to sub-systems, Jarvis.  We'll start with the repulsor jets.
+1196|47|Let's try this glorified cigarette lighter...
+1197|15|Lev Chapelsky
+1198|116|Level up weapons by using them and unlock more powerful versions. The tougher the enemy, the more experience points.
+1199|15|Levels Audio
+1200|40|Licensed courtesy of Downlane Limited
+1201|24|Light Gatling Gun
+1202|15|Lina Eriksson
+1203|15|Linda Lei
+1204|15|Lisa Bonifacino
+1205|15|Lisa Fowle
+1206|15|Lisa Schaffer
+1207|15|Load Game
+1208|31|Load failed! Please try again.
+1209|15|Load successful
+1210|31|Loading bay opening now, sir.
+1211|24|Loading game settings.
+1212|24|Loading saved game.
+1213|40|Local urban area.  ETA 1 minute.
+1214|63|Located switch to open secondary cargo bay, sir.  Marked.
+1215|47|Located the holding cell for the soldiers, sir.
+1216|15|Logan Parr
+1217|85|Look, Rhodey, they got whatever was in stock.  The usual stuff. Don't pin this on me.
+1218|24|Lorenzo De Gregori
+1219|24|Louis-Guy Dumais
+1220|24|Louis-Étienne Rivet
+1221|15|Luana Luna
+1222|15|Luke Gardner
+1223|15|Luke Hoppel
+1224|15|Luke Letizia
+1225|15|Lumi Docan
+1226|15|Lynn Daniel
+1227|15|Lysanne Martin
+1228|8|M
+1229|15|MAGGIA SOLDIER
+1230|40|MAKE YOUR WAY THROUGH THE CAVERNS.
+1231|31|MANAGER, ARTISTS AND REPERTOIRE
+1232|31|MANAGER, CONSUMER RESEARCH
+1233|31|MANAGER, RESEARCH AND ANALYSIS
+1234|40|MANAGER, RETAIL BUSINESS ANALYSIS
+1235|24|MANAGER, SALES ANALYSIS
+1236|15|MARC SCARLOTTI
+1237|8|MARK I
+1238|8|MARK II
+1239|8|MARK III
+1240|24|MARKETING DIRECTORS
+1241|24|MARKETING MANAGER
+1242|24|MASTER TECHNICIANS
+1243|31|MASTERING LAB TECHNICIANS
+1244|24|MASTERING SUPERVISOR
+1245|8|MELEE
+1246|24|MISSION COMPLETE.
+1247|24|MISSION DESCRIPTION
+1248|15|MISSION FAILED
+1249|40|MISSION FAILED: C4 CHARGES EXPLODED
+1250|47|MISSION FAILED: MINE DESTROYED CIVILIAN TARGET
+1251|40|MISSION FAILED: MISSILE IMPACT DETECTED
+1252|31|MISSION FAILED: PEPPER IS DEAD
+1253|47|MISSION FAILED: WEAPON TRANSPORT DESTROYED.
+1254|47|MISSION FAILED: WEAPON TRANSPORT ESCAPED.
+1255|24|MISSION OBJECTIVE
+1256|40|MISSION OVER:\nCIVILIAN CASUALTY.
+1257|40|MISSION OVER: CIVILIAN CASUALTY.
+1258|24|MISSION STATISTICS
+1259|8|MISSIONS
+1260|8|MODELERS
+1261|24|MODELING AND TEXTURES
+1262|8|MONO
+1263|8|MOVE
+1264|15|MOVE BACKWARD
+1265|15|MOVE FORWARD
+1266|15|MOVE LEFT
+1267|15|MOVE RIGHT
+1268|15|MOVIE TRAILER
+1269|15|MUSIC LICENSING
+1270|15|MUSIC VOLUME
+1271|15|Maggia Compound
+1272|96|Maggia's in shambles, Tony.  Without the profits from selling weapons, they'll be bankrupt soon.
+1273|228|Maggia's production facilities have been destroyed, with most remaining weapons located at their fortress-like headquarters with military-grade defenses. Maggia saw fit to attack Stark Industries - it's time to return the favor.
+1274|15|Main Objective
+1275|79|Man, you're a hell of a pilot, Tony. You ever think about joining the military?
+1276|40|Manual Heart System reboot activated.
+1277|24|Manual override failed. 
+1278|47|Manual override necessary for Heart System.
+1279|56|Manual override successful. Heart System active.
+1280|15|Marc Devault
+1281|15|Marc Durocher
+1282|15|Marc Lalande
+1283|15|Marco Borrelli 
+1284|15|Marek Schneider
+1285|15|Maria Radice
+1286|15|Marie Ducassou
+1287|15|Marie-Jo Leroux
+1288|24|Marie-Josée Cloutier
+1289|15|Marie-Ève Danis
+1290|15|Mario Raymond
+1291|24|Marjorie Puruganan
+1292|15|Mark Bennett
+1293|15|Mark Griskey
+1294|15|Mark Le Breton 
+1295|15|Mark Simmons
+1296|15|Marlon Grant
+1297|24|Marshall Almeida 
+1298|24|Marta Lois Gonzalez
+1299|15|Martin Bilodeau
+1300|15|Martin Caya
+1301|15|Martin Dufour
+1302|15|Martin Saindon
+1303|15|Martin Walker
+1304|15|Marvel Studios
+1305|15|Marvin Burke
+1306|15|Masashi Otake
+1307|15|Mathieu Fecteau
+1308|15|Matt Ellison
+1309|15|Matt Lemberger
+1310|15|Matt Vining
+1311|15|Maxime Roy
+1312|15|May Hayes
+1313|56|Maybe so. But at least I didn't betray his legacy.
+1314|56|Maybe the last weapon, Pepper... the Iron Man suit.
+1315|15|Melissa Blegen
+1316|24|Men with guns!  Outside!
+1317|15|Meredith Monroe
+1318|24|Meteor MH Rockets
+1319|15|Michael Chong
+1320|24|Michael Drinkwater
+1321|15|Michael Hanley
+1322|15|Michael Kacz
+1323|15|Michael Kuntze
+1324|15|Michael McHale
+1325|24|Michael Perretta
+1326|15|Michael Schwenk
+1327|15|Michael Steward
+1328|24|Michael Trussler
+1329|24|Michael Willenborg
+1330|15|Michelle Blake
+1331|24|Michelle Vuckovich
+1332|24|Middle Mouse Button
+1333|15|Mike Baugh
+1334|15|Mike Blake
+1335|15|Mike Evans 
+1336|15|Mike Hayes
+1337|15|Mila Kirillova
+1338|56|Mines have reached their targets. Casualties confirmed.
+1339|8|Minus
+1340|15|Miriel Robidoux
+1341|24|Missile destroyed, sir.
+1342|31|Missile ignition detected, sir.
+1343|56|Missile launch system detected, sir. Marked on radar.
+1344|8|Mission:
+1345|15|Mohammed Ajaib
+1346|24|Montreal, Canada
+1347|40|More ammo! this should come in handy.
+1348|40|More ammo... this should come in handy.
+1349|47|More ammo… this should come in handy.
+1350|40|More civilians detected in area, sir.
+1351|40|More incoming missiles detected.
+1352|15|Morgan Gibbons
+1353|8|Mouse
+1354|24|Mouse Wheel Down
+1355|15|Mouse Wheel Up
+1356|72|Mr. Scarlotti appears to be shielded, sir.  Attacks are ineffective.
+1357|79|Mr. Scarlotti appears to have augmented himself with synthetic muscles, sir.
+1358|8|Music
+1359|15|Médéric Chassé
+1360|8|N
+1361|8|NEW GAME
+1362|72|NEW OBJECTIVE:\nBREAK THE FIRST LINE OF DEFENSE OUTSIDE THE SHIP.
+1363|40|NEW OBJECTIVE:\nBRING DOWN STANE.
+1364|47|NEW OBJECTIVE:\nCLOSE THE ALPHA DEPOT DOORS.
+1365|47|NEW OBJECTIVE:\nCLOSE THE BETA DEPOT DOORS.
+1366|88|NEW OBJECTIVE:\nCOLLAPSE THE ENTRYWAY TO DIVERT THE WEAPON TRANSPORT FROM ITS MAIN ROUTE.
+1367|47|NEW OBJECTIVE:\nCOMPLETE THE WEAPON TRAINING.
+1368|31|NEW OBJECTIVE:\nDEFEAT FROST.
+1369|31|NEW OBJECTIVE:\nDEFEAT HORGAN.
+1370|40|NEW OBJECTIVE:\nDEFEAT MARC SCARLOTTI.
+1371|47|NEW OBJECTIVE:\nDEFEAT THE STOLEN HELICOPTER.
+1372|47|NEW OBJECTIVE:\nDEFEAT TIN CAN ARMOR REPLICAS.
+1373|40|NEW OBJECTIVE:\nDEFEAT TITANIUM MAN.
+1374|40|NEW OBJECTIVE:\nDEFUSE C4 CHARGES.
+1375|47|NEW OBJECTIVE:\nDESTROY AIM COMPUTER MAINFRAME.
+1376|72|NEW OBJECTIVE:\nDESTROY MINES BEFORE THEY REACH CIVILIAN TARGETS.
+1377|47|NEW OBJECTIVE:\nDESTROY THE BATTLESUIT FACTORY.
+1378|63|NEW OBJECTIVE:\nDESTROY THE BLAST DOOR SHIELDING THE MAIN DOOR.
+1379|40|NEW OBJECTIVE:\nDESTROY THE CARGO TRAIN.
+1380|47|NEW OBJECTIVE:\nDESTROY THE CONTROL BUNKERS.
+1381|47|NEW OBJECTIVE:\nDESTROY THE CONTROL CENTER.
+1382|79|NEW OBJECTIVE:\nDESTROY THE CRATES CONTAINING THE PARTS OF THE FIRST REACTOR.
+1383|40|NEW OBJECTIVE:\nDESTROY THE DREADNOUGHT.
+1384|47|NEW OBJECTIVE:\nDESTROY THE FLYING FORTRESS.
+1385|56|NEW OBJECTIVE:\nDESTROY THE LAST OF THE WEAPON CRATES.
+1386|40|NEW OBJECTIVE:\nDESTROY THE MAIN CANNONS.
+1387|40|NEW OBJECTIVE:\nDESTROY THE MAIN EMITTER.
+1388|47|NEW OBJECTIVE:\nDESTROY THE WEAPON CACHES.
+1389|47|NEW OBJECTIVE:\nDESTROY THE WEAPON TRANSPORT.
+1390|72|NEW OBJECTIVE:\nDESTROY WEAPON CACHES WITHOUT HARMING ANY CIVILIANS.
+1391|72|NEW OBJECTIVE:\nDISABLE SURGE PROTECTION CIRCUITS ON THE 4 REACTORS.
+1392|47|NEW OBJECTIVE:\nDISABLE THE EAST POWER FACILITY.
+1393|40|NEW OBJECTIVE:\nDISABLE THE EMP EMITTERS.
+1394|56|NEW OBJECTIVE:\nDISABLE THE NORTH POWER FACILITY.
+1395|47|NEW OBJECTIVE:\nDISABLE THE WEST POWER FACILITY.
+1396|63|NEW OBJECTIVE:\nDISRUPT MAGGIA'S OPERATIONS IN THE REGION.
+1397|40|NEW OBJECTIVE:\nENGAGE THE MERCENARIES.
+1398|40|NEW OBJECTIVE:\nESCAPE FROM CAPTIVITY.
+1399|47|NEW OBJECTIVE:\nFIND OUT WHAT MAGGIA IS UP TO.
+1400|82|NEW OBJECTIVE:\nFIND OUT WHO IS BEHIND THE THEFT OF THE PROTOTYPE AIRCRAFT CARRIER.
+1401|56|NEW OBJECTIVE:\nFIND THE AREA WHERE PEPPER IS BEING HELD.
+1402|47|NEW OBJECTIVE:\nFLEE FROM YOUR PRISON CELL.
+1403|63|NEW OBJECTIVE:\nFLY THROUGH BEACONS USING AFTERBURNER MODE.
+1404|72|NEW OBJECTIVE:\nFOLLOW THE WEAPON TRANSPORT WITHOUT DESTROYING IT.
+1405|56|NEW OBJECTIVE:\nFORCE OPEN THE MAIN DOOR OF THE MANSION.
+1406|56|NEW OBJECTIVE:\nFREE-FALL TO PERFORM FLOOR PUNCH.
+1407|79|NEW OBJECTIVE:\nGAIN ACCESS TO THE MAIN ENGINE CONSOLE AND CREATE A POWER SURGE.
+1408|56|NEW OBJECTIVE:\nHACK COMPUTER TO GAIN INFORMATION.
+1409|47|NEW OBJECTIVE:\nHOVER THROUGH THE BEACONS.
+1410|47|NEW OBJECTIVE:\nINFILTRATE THE MILITARY BASE.
+1411|47|NEW OBJECTIVE:\nLOCATE THE SOURCE OF THE SIGNAL.
+1412|56|NEW OBJECTIVE:\nMAKE YOUR WAY THROUGH THE CAVERNS.
+1413|47|NEW OBJECTIVE:\nOPEN THE HATCH OF THE CARGO BAY.
+1414|47|NEW OBJECTIVE:\nOPEN THE LOADING BAY DOORS.
+1415|40|NEW OBJECTIVE:\nOPEN THE TAINTER GATE.
+1416|56|NEW OBJECTIVE:\nPREVENT AIM FROM DESTROYING THE MAIN LAB.
+1417|56|NEW OBJECTIVE:\nPREVENT MISSILES FROM BEING LAUNCHED.
+1418|72|NEW OBJECTIVE:\nPREVENT THE MISSILES FROM DESTROYING THE MAIN COMPLEX.
+1419|79|NEW OBJECTIVE:\nPREVENT THE RUSSIANS FROM LEAVING WITH THE SECOND REACTOR.
+1420|79|NEW OBJECTIVE:\nPROCEED FURTHER DOWN TO INVESTIGATE THE PURPOSE OF THE FACILITY.
+1421|47|NEW OBJECTIVE:\nREACH CENTRAL DATA STORAGE.
+1422|47|NEW OBJECTIVE:\nREACH FROST'S COMMAND CENTER.
+1423|56|NEW OBJECTIVE:\nREACH THE LOWEST LEVEL OF THE FACILITY.
+1424|63|NEW OBJECTIVE:\nREACH THE VILLAGE WHERE THE WEAPON TRANSPORT IS.
+1425|47|NEW OBJECTIVE:\nRECOVER STOLEN BLUEPRINTS.
+1426|79|NEW OBJECTIVE:\nRESCUE THE COMMAND CREW BEING HELD CAPTIVE INSIDE THE CARGO BAY.
+1427|31|NEW OBJECTIVE:\nSAVE PEPPER.
+1428|56|NEW OBJECTIVE:\nSEAL THE OPEN CASKS IN ALPHA DEPOT.
+1429|63|NEW OBJECTIVE:\nSECURE ALPHA AND BETA NUCLEAR WASTE DEPOTS.
+1430|47|NEW OBJECTIVE:\nSECURE THE LAST WASTE DEPOT.
+1431|56|NEW OBJECTIVE:\nSTOP THE THEFT OF RADIOACTIVE MATERIAL.
+1432|47|NEW OBJECTIVE:\nTEST THE NEW IRON MAN SUIT.
+1433|40|NEW OBJECTIVE: \nDEFEAT TITANIUM MAN.
+1434|56|NEW OBJECTIVE: SEAL THE OPEN CASKS IN BETA DEPOT.
+1435|15|NEXT AVENGERS
+1436|15|NEXT PAGE
+1437|8|NO
+1438|8|NORMAL
+1439|15|Nadine Bieshaar
+1440|87|Nah! No problem. We destroy the compound and then mission accomplished. No more Maggia.
+1441|40|Nah. I don't like taking orders. 
+1442|15|NamGyu Gang
+1443|15|Nancy Nadeau
+1444|24|NanoTech Knitters
+1445|15|Naoya Tsurumi
+1446|15|Natalie Cooke
+1447|15|Nathalie Ransom
+1448|15|Nathan Haynes
+1449|15|Nathan Lachance
+1450|72|Negative. Computer detected nearby, sir. Unable to interface from here.
+1451|40|Never better. Jarvis. Status report.
+1452|24|New technology unlocked!
+1453|8|Next
+1454|91|Next destination marked on your heads-up display, sir.  You will also see it on your radar.
+1455|15|Nice shot, man!
+1456|15|Nicky Boxall
+1457|15|Nicolas Déry
+1458|15|Nicolas Moreau
+1459|15|Nicolas Oroc
+1460|15|Nicolas Trudel
+1461|15|Niroth Keo
+1462|15|Nivine Emeran 
+1463|8|No
+1464|110|No EyeToy谠 USB Camera connected. \nPlease connect your EyeToy谠 USB Camera to the upper or lower USB connector. 
+1465|40|No Iron Man save game data present.
+1466|131|No USB microphone or USB headset connected. \nPlease connect your USB microphone or USB headset to the upper or lower USB connector.
+1467|72|No can do, Tony. They've got countermeasures. Can't even see you.
+1468|72|No doubt about it... Our intel says it's an AIM research facility.
+1469|24|No more weapons, Stane.
+1470|72|No problem. By the time they realize I'm here, I'll be long gone.
+1471|15|No quitting!
+1472|15|No way to tell.
+1473|40|No! That's ridiculous. I'm coming back!
+1474|90|No, Tony! We're under attack! I don't understand. The weapons are gone. What do they want?
+1475|120|No, sir. Computer data suggests that Maggia is scheduled to make a large purchase in the near future. A flying fortress.
+1476|84|No, sir. I suggest staying clear.  It may have adverse effect on suit functionality.
+1477|24|No, wait. Don't do that.
+1478|101|No.  AIM recently launched a tethered satellite.  I remember something about a solar collection grid.
+1479|31|No.  No, those aren't mine.  
+1480|15|No. Now do it.
+1481|31|No. This is my responsibility.
+1482|24|No... I've failed!
+1483|31|No... I've failed…
+1484|15|NoConvert
+1485|15|Noah Musler
+1486|47|Nobody's coming. You're on your own, Bullski.
+1487|8|Nooooo!
+1488|40|Not Charlie, Rhodey. It's me, Tony.
+1489|15|Not any more.
+1490|31|Not bad.  Let's try flight.
+1491|56|Not enough time, sir.  Please prepare to engage.
+1492|40|Nothing! I'm coming home.
+1493|31|Nothing… I'm coming home.
+1494|31|Now it's your turn, Stane.
+1495|92|Now let's try the Chest Repulsor, Jarvis. I'll divert more energy in my Repulsor tech and...
+1496|203|Now mobile - yet cornered - in his mechanized suit, a dangerously armored Obadiah Stane threatens Pepper and the rest of the city. Return to Stark Industries and stop the desperation of this Iron Monger.
+1497|56|Now that their assets are frozen, they've holed up.
+1498|8|Now.
+1499|31|Nowhere to be found, Tony.
+1500|15|Nuclear Winter
+1501|40|Numbers aren't everything, Whitney.
+1502|8|Numlock
+1503|15|Numpad Comma
+1504|15|Numpad Enter
+1505|15|Numpad Equal
+1506|8|Numpad0
+1507|8|Numpad1
+1508|8|Numpad2
+1509|8|Numpad3
+1510|8|Numpad4
+1511|8|Numpad5
+1512|8|Numpad6
+1513|8|Numpad7
+1514|8|Numpad8
+1515|8|Numpad9
+1516|8|O
+1517|15|OBADIAH STANE
+1518|15|OBJECTIVES
+1519|8|OFF
+1520|24|OK, I made it inside.
+1521|167|OK, Rhodey. We're coming up on the mother lode here. I made a mint on Maggia before we cancelled the contract, so they probably have more weapons than most countries. 
+1522|56|OK, Tony. You're not planning anything crazy, are you?
+1523|24|OK, now I'm sure.
+1524|15|OK, what next?
+1525|56|OK. It's just a door. Should be easy to handle. Right?
+1526|8|ON
+1527|24|ONLINE MARKETING MANAGER
+1528|56|OPEN SUPPLY CRATES TO REFILL YOUR WEAPON SUPPLIES.
+1529|56|OPEN SUPPLY CRATES TO REFILL YOUR WEAPONS SUPPLIES.
+1530|40|OPEN THE HATCH OF THE CARGO BAY.
+1531|31|OPEN THE LOADING BAY DOORS.
+1532|24|OPEN THE TAINTER GATE.
+1533|15|OPERATIONS
+1534|8|OPTIONS
+1535|24|ORIGINAL MUSIC BY
+1536|15|OUTGOING... 
+1537|8|OUTPUT
+1538|15|Objectives
+1539|24|Objects Destroyed
+1540|31|Oh my God. Look at that thing.
+1541|15|Oh! Great.
+1542|56|Oh, I dunno, billionaire playboy genius? You tell me.
+1543|97|Oh... right. I get it. They can't BUY my weapons anymore, so they're going to TAKE them instead. 
+1544|47|Oil tanker on highway is highly flammable, sir.
+1545|31|Okay, any illogical targets?
+1546|15|Olivier Martin
+1547|15|Olivier Nicolas
+1548|15|Olivier Renaud
+1549|8|On it.
+1550|8|Oof!
+1551|24|Optimal Beam Damage
+1552|15|Oscar Peirera
+1553|47|Override failure. Backup system activated.
+1554|56|Override system critical. Permanent failure imminent.
+1555|24|Overwrite Successful
+1556|40|Overwrite failed! Please try again.
+1557|24|Overwriting data.
+1558|8|P
+1559|8|PAUSE
+1560|31|PCB PRODUCTION COORDINATOR
+1561|15|PCB Productions
+1562|24|PCB SOUND DESIGN
+1563|8|PEPPER
+1564|24|PEPPER! PEPPER! 
+1565|8|PILOT
+1566|8|POINT
+1567|24|POST SOUND SUPERVISOR
+1568|15|PRESIDENT
+1569|15|PRESIDENT / CEO
+1570|24|PRESIDENT AND COO
+1571|24|PRESIDENT OF PRODUCTION
+1572|15|PRESIDENT/COO
+1573|15|PRESS ENTER
+1574|15|PREV. PAGE
+1575|47|PREVENT AIM FROM DESTROYING THE MAIN LAB.
+1576|40|PREVENT MISSILES FROM BEING LAUNCHED.
+1577|56|PREVENT THE MISSILES FROM DESTROYING THE MAIN COMPLEX.
+1578|63|PREVENT THE RUSSIANS FROM LEAVING WITH THE SECOND REACTOR.
+1579|72|PROCEED FURTHER DOWN TO INVESTIGATE THE PURPOSE OF THE FACILITY.
+1580|8|PRODUCER
+1581|24|PRODUCT MANAGERS
+1582|24|PRODUCTION ASSISTANT
+1583|24|PRODUCTION COORDINATOR
+1584|24|PRODUCTION MANAGER
+1585|15|PRODUCTION TEAM
+1586|15|PROGRAMMING
+1587|15|PROJECT LEAD
+1588|15|PROJECT MANAGER
+1589|24|PROJECT MANAGERS
+1590|15|PROPULSION
+1591|24|PROPULSION SYSTEM ONLINE
+1592|24|PUBLIC RELATIONS MANAGER
+1593|24|PUBLISHING MANAGER
+1594|24|PURCHASING MANAGER
+1595|15|Page Down
+1596|8|Page Up
+1597|15|Paolo Stanner
+1598|24|Paquito Hernandez
+1599|15|Paul Hann
+1600|15|Paul Kolesnik
+1601|24|Pauline Dansette
+1602|8|Pause
+1603|8|Pepper!
+1604|31|Pepper! Flip that switch again.
+1605|24|Pepper! Nooooo!
+1606|15|Pepper! Nooooo…
+1607|40|Pepper! These are Maggia soldiers.
+1608|24|Pepper's in there.
+1609|40|Pepper, I lost Obadiah.  Get him back.
+1610|56|Pepper, I want you to get everybody out of here. Now. 
+1611|72|Pepper, I'm going to be running some field tests. Hold all my calls.
+1612|109|Pepper. Look at the control board. Flip the third switch, bottom left. It'll build up a charge, so get ready.
+1613|24|Pepper. Where's Stane?
+1614|31|Pepper. You all right in there?
+1615|31|Performed by Black Sabbath
+1616|63|Perhaps with a large electrical current, or an EMP strike.
+1617|40|Permanent system failure imminent.
+1618|79|Person in charge of compound is one Whitney Frost. Can't get her on the line.
+1619|15|Peter Dollack
+1620|15|Philip Ranches
+1621|24|Philippe Charron
+1622|24|Philippe Dompierre
+1623|15|Philippe Renaud
+1624|24|Pierre-Luc Du Sault
+1625|24|Pierre-Luc Labbée
+1626|40|Placing markers for flight testing, sir.
+1627|31|Play with the default armor.
+1628|15|Please do.
+1629|47|Please note that this uses more energy, sir.
+1630|8|Pod 9
+1631|8|Power
+1632|15|Power Stomp
+1633|40|Power station destroyed.  One remaining.
+1634|40|Power station destroyed.  Two remaining.
+1635|24|Press the START button
+1636|47|Probably three, four thousand casualties.
+1637|63|Prometheus missile detected. Stark technology. Long-range. 
+1638|47|Prometheus missile impact detected, sir. 
+1639|40|Proton cannon coming online, sir.
+1640|82|Proton cannon detected on central island underground.  It has a force shield, sir.
+1641|72|Proton cannon detected underground.  It has a force shield, sir.
+1642|8|Q
+1643|24|QA ASSISTANT LEAD
+1644|15|QA COORDINATOR
+1645|8|QA GROUP
+1646|8|QA LEAD
+1647|15|QA LEAD TESTER
+1648|15|QA SUPERVISOR
+1649|15|QA SUPERVISORS
+1650|15|QA TESTERS
+1651|15|QUALITY MANAGER
+1652|15|QUICK TURN
+1653|8|QUIT
+1654|56|QUIT LEVEL?\nWARNING: ALL UNSAVED PROGRESS WILL BE LOST
+1655|8|R
+1656|8|RANGE
+1657|31|REACH CENTRAL DATA STORAGE.
+1658|31|REACH FROST'S COMMAND CENTER.
+1659|40|REACH THE LOWEST LEVEL OF THE FACILITY.
+1660|56|REACH THE VILLAGE WHERE THE WEAPON TRANSPORT IS.
+1661|40|RECORDING ENGINEER AND DIALOG EDITOR
+1662|31|RECOVER STOLEN BLUEPRINTS.
+1663|24|REGIONAL DIRECTOR, SALES
+1664|8|REPULSOR
+1665|72|RESCUE THE COMMAND CREW BEING HELD CAPTIVE INSIDE THE CARGO BAY.
+1666|15|RESET SETTINGS
+1667|15|RESET SETTINGS?
+1668|8|RESTART
+1669|56|RESTART LEVEL?\nWARNING: ALL PROGRESS WILL BE LOST.
+1670|8|RHODES
+1671|8|RIGGING
+1672|8|RIGHT
+1673|8|RUMBLE
+1674|15|RUSSIAN SOLDIER
+1675|31|Radar system back online, sir.
+1676|72|Radioactive signature of first reactor detected and marked, sir.
+1677|47|Randy Eckhardt of Eckhardt Consulting, Inc.
+1678|8|Range
+1679|24|Raymond Theriault
+1680|24|Reboot System activated.
+1681|24|René-Martin Pauzé
+1682|15|Renée Teloka
+1683|24|Repulsor Floor Punch
+1684|24|Repulsor Longer Range
+1685|15|Repulsor Tech
+1686|24|Repulsor Technology
+1687|15|Repulsors Mk I
+1688|15|Repulsors Mk II
+1689|24|Repulsors Mk III
+1690|15|Repulsors Mk IV
+1691|15|Repulsors Mk V
+1692|15|Repulsors Mk VI
+1693|270|Repulsors use the latest technology developed by Tony Stark right before he was kidnapped. They are capable of dealing non-lethal damage at a great range and come in two basic flavors: quick-firing hand-based version and powerful, but slow-charging, chest-based Unibeam.
+1694|8|Retry
+1695|8|Return
+1696|15|Rey Buzon
+1697|15|Rhianna Kellom
+1698|124|Rhodes has informed you of a large stockpile of weapons hidden in the area. Follow an enemy transport vehicle to find them. 
+1699|79|Rhodes, I'm shutting down the main computer. That should stop the missiles...
+1700|91|Rhodey! I'll take out the missiles, but you'd better start evacuating people, just in case.
+1701|8|Rhodey.
+1702|56|Rhodey.  They've done it.  They have a power source.
+1703|15|Rhonda Karl
+1704|15|Ricardo Gomez
+1705|24|Ricardo Rodriguez
+1706|15|Richard Carveth
+1707|15|Richard Jesfadt
+1708|15|Rick Imperial
+1709|15|Rick Naylor
+1710|8|Right
+1711|15|Right Alt
+1712|15|Right Bracket
+1713|15|Right Control
+1714|24|Right Mouse Button
+1715|15|Right Shift
+1716|15|Right Windows
+1717|24|Right on! You did it!
+1718|15|Robert April
+1719|24|Robert Downey Jr. 
+1720|24|Robert Downey, Jr.
+1721|15|Robert Lightner
+1722|15|Robert Shatzkin
+1723|15|Rocco Vienna
+1724|125|Rockets with an added twist: the warhead separates on impact, discharging an additional 3 micro-rockets, for that extra BOOM.
+1725|15|Rodrigo Aberin
+1726|24|Roger that.  Engage.
+1727|15|Ronald Quevedo
+1728|15|Ross Caoili
+1729|15|Ruben Baez
+1730|15|Running away? 
+1731|15|Ryan Jones
+1732|15|Ryan Medina
+1733|15|Ryan Pickering
+1734|15|Ryan Potter
+1735|15|Rémi Racine
+1736|8|S
+1737|15|SALES ANALYST
+1738|15|SALES MANAGERS
+1739|31|SALES OPERATIONS DIRECTOR
+1740|15|SAVE GAME
+1741|24|SAVE KEYBOARD CONTROLS?
+1742|15|SAVE PEPPER.
+1743|15|SAVE SETTINGS?
+1744|15|SCARLOTTI
+1745|40|SEAL THE OPEN CASKS IN ALPHA DEPOT.
+1746|40|SEAL THE OPEN CASKS IN BETA DEPOT.
+1747|47|SECURE ALPHA AND BETA NUCLEAR WASTE DEPOTS.
+1748|31|SECURE THE LAST WASTE DEPOT.
+1749|40|SEGA Europe Limited Staff Credits
+1750|15|SEGA of America
+1751|8|SELECT
+1752|40|SELECT A NEW KEY FOR THIS ACTION
+1753|24|SELECT SAVE SLOT
+1754|24|SELECT SAVED GAME
+1755|24|SENIOR CINEMATIC ARTIST
+1756|40|SENIOR CREATIVE SERVICES MANAGER
+1757|24|SENIOR DIRECTOR, SALES
+1758|24|SENIOR LEGAL COUNSEL
+1759|15|SENIOR PRODUCER
+1760|24|SENIOR PRODUCT MANAGER
+1761|31|SENIOR PUBLIC RELATIONS MANAGER
+1762|31|SENIOR PURCHASING COORDINATOR
+1763|24|SENIOR TEAM LEAD
+1764|24|SENIOR UI DESIGNER
+1765|40|SENIOR VICE PRESIDENT, SALES AND MOBILE
+1766|8|SET UP 1
+1767|8|SET UP 2
+1768|8|SET UP 3
+1769|8|SET UP 4
+1770|24|SFX/DIALOG VOLUME
+1771|15|SHIFT MANAGERS
+1772|24|SILVER CENTURION
+1773|15|SOUND DESIGN
+1774|24|SOUND TECHNICAL DIRECTOR
+1775|15|SPECIAL THANKS
+1776|8|SPEED
+1777|24|STANDARDS COORDINATOR
+1778|15|STANDARDS LEADS
+1779|24|STANDARDS SUPERVISOR
+1780|24|STANDARDS TECHNICIANS
+1781|24|STANDARDS TESTERS
+1782|8|STANE
+1783|15|STARK ENGINEER
+1784|15|START MISSION
+1785|15|STATISTICS
+1786|8|STEREO
+1787|40|STOP THE THEFT OF RADIOACTIVE MATERIAL.
+1788|31|STORY BOARDS AND ANIMATICS
+1789|24|STORY CONSULTANT
+1790|15|STRONG ARMOR
+1791|24|STRONG PROPULSION
+1792|15|STRONG WEAPON
+1793|15|SUBTITLES
+1794|8|SUCCESS
+1795|8|SURROUND
+1796|8|SWING
+1797|24|SYSTEM MALFUNCTION
+1798|15|SYSTEM ONLINE
+1799|15|Sameer Malik 
+1800|15|Samuel Morgan
+1801|15|Sarah Beers
+1802|15|Sarah Elliot
+1803|15|Save Pepper
+1804|15|Save Pepper.
+1805|31|Save failed! Please try again.
+1806|15|Save game
+1807|15|Save game?
+1808|15|Save successful
+1809|15|Saving game.
+1810|47|Scaleform GFx provided by Scaleform Corporation
+1811|15|Scott Lambrecht
+1812|8|Script
+1813|8|Scroll
+1814|40|Secondary cargo doors open, sir. 
+1815|15|Secret Level
+1816|8|Select
+1817|31|Select saved game to overwrite
+1818|15|Seth Lehman
+1819|15|Shaun Toub
+1820|15|Shawn Dobbins
+1821|15|Shawn Green
+1822|15|Shawn Guzzo
+1823|47|She won't pick up. She knows why I'm here. 
+1824|15|Shelley Johnson
+1825|15|Sherry Han
+1826|15|Shiva Allari
+1827|24|Shooting Accuracy
+1828|56|Should have seen that coming... no going back now.
+1829|24|Show me, Jarvis.
+1830|8|Showdown
+1831|15|Shurjeel Tousif
+1832|15|Simon Jeffery
+1833|15|Simon Rinfret
+1834|15|Simon Theriault
+1835|109|Sir, I have detected a radar jamming device. If you destroy it, you will be able to access your radar system.
+1836|72|Sir, We have been spotted by US radar. They're scrambling jets now.
+1837|72|Sir, central data storage located. Contains fortress blueprints.
+1838|56|Sir, convoy is moving towards secondary staging area.
+1839|72|Sir, his armor is absorbing radiation. Now is the time to strike.
+1840|24|Sir, more civilians.
+1841|81|Sir, my sensors indicate a weapons transport vehicle nearby, preparing to leave. 
+1842|63|Sir, please remain within the boundaries of the compound.
+1843|136|Sir, radiation levels are dangerously high inside the depot.  Soldiers may have opened the dry casks, exposing the spent nuclear fuel.  
+1844|72|Sir, reading another strong radioactive signal. Visible on your radar.
+1845|40|Sir, she may be inside the mansion.
+1846|63|Sir, that vehicle has Electro Magnetic Pulse capability. 
+1847|91|Sir, the enemy's armor is in a critical state. More radiation, and it will surely explode. 
+1848|72|Sir, the sandstorm is affecting the suit. Systems may become unstable.
+1849|31|Sir, the truck is getting away.
+1850|40|Sir, there are civilians in the area.
+1851|40|Sir, there are mines in the area.
+1852|56|Sir, there is another missile preparing to launch.
+1853|40|Sir, they are shielded. Stark hardware.
+1854|47|Sir, this is outside the area of conflict.
+1855|112|Sir, those floors appear to be carrying a large electrical charge. Stepping on them might cause damage to armor.
+1856|56|Sir, weapon performance analysis system now online.
+1857|149|Sir. C4 charges have been placed on a nearby freight train. Gas tanks could cause considerable damage to the surrounding area. There is limited time.
+1858|47|Sir. There are American forces in the area.
+1859|24|Sit tight.  I got you.
+1860|40|Sit tight. I'll get us out of here.
+1861|8|Sleep
+1862|24|Smart Targeting System
+1863|40|So Rhodey, you gonna be my wing man? 
+1864|15|So long, Stark!
+1865|15|So what now?
+1866|56|So why? They already own a bunch of your weapons.
+1867|15|So, this is it?
+1868|8|Soldier
+1869|72|Somewhere underground. It's gonna be tough to find in this sandstorm.
+1870|15|Sophie Lessard
+1871|31|Sorry, pal. Have fun with that.
+1872|8|Space
+1873|8|Speed
+1874|151|Sporting new colors, Tony used this suit during his fight with Iron Monger, his days as a West Coast Avenger, and in the first "Armor Wars" storyline. 
+1875|24|Stan 'The Man' Lee
+1876|24|Stan Miskiewicz 
+1877|120|Standard-issue minigun. High fire rate and low accuracy. Perfect against troops, but inefficient against heavy vehicles.
+1878|89|Stane worked with us. But even he couldn't give us what we need. So now we will take it. 
+1879|24|Stane's really upset.
+1880|56|Stark gunship launch detected near hangar 3, sir.
+1881|24|Stay down, Stane.
+1882|24|Stefania Breveglieri
+1883|15|Stephen Akana
+1884|15|Stephen Dickson
+1885|24|Stephen Etheridge
+1886|15|Stephen Frost
+1887|15|Stephen Stanton
+1888|31|Stephen Warneford-Bygrave
+1889|15|Steve Davy
+1890|15|Steve Groll
+1891|15|Steven Cook 
+1892|8|Stop
+1893|40|Stop the theft of radioactive material.
+1894|63|Stop, please.  I know you.  And this isn't what you want.
+1895|72|Stress on Heart System too great. Will permanently fail next time.
+1896|31|Stroll outta my airspace.  Now.
+1897|24|Stuart Arrowsmith
+1898|15|Stéphane Brochu
+1899|15|Stéphane Dubois
+1900|24|Stéphane Larouche
+1901|15|Stéphane Poulin
+1902|15|Stéphane Ramaël
+1903|15|Stéphanie Houde
+1904|15|Substract
+1905|15|Successful
+1906|24|Sue Hughes-Taigen
+1907|31|Suggest sealing the doors, sir.
+1908|8|Suit
+1909|81|Suit has taken moderate damage. Suggest you avoid such direct hits in the future.
+1910|24|Sunspear 2.0 AGMS
+1911|24|Sunspear Missiles
+1912|24|Superconductor Coupler
+1913|108|Surge protection circuits protect all reactors, sir.  Circuits underneath hatches, next to engines. Marking.
+1914|31|Survive Titanium Man's assault.
+1915|15|Susan O'Connor
+1916|15|Susan Pickett
+1917|8|SysRQ
+1918|40|System back online successfully.
+1919|24|System charged, Tony.
+1920|24|System critical.
+1921|40|System failure. Backup activated.
+1922|40|System is charged, Tony. I think.
+1923|8|T
+1924|15|T.J Burke
+1925|8|TAP
+1926|24|TARGET ELIMINATED
+1927|15|TEAM LEAD
+1928|15|TECH LEAD
+1929|24|TECHNICAL ART DIRECTOR
+1930|24|TECHNICAL DIRECTOR
+1931|31|TECHNICAL LEAD PROGRAMMER
+1932|31|TECHNICAL STANDARDS ANALYST
+1933|24|TECHNICAL STANDARDS LEAD
+1934|24|TECHNICAL UI DESIGNERS
+1935|40|TECHNOLOGICAL ADVANCEMENT POINTS:
+1936|31|TEST THE NEW IRON MAN SUIT.
+1937|8|TESTER
+1938|8|TESTERS
+1939|24|THANK you, Jarvis.
+1940|40|THANKS TO THE IRON MAN FILM TEAM
+1941|24|THAT'S not good.
+1942|47|THE ENERGY POOL WILL REGENERATE OVER TIME.
+1943|56|THE TOUGHER THE ENEMY, THE MORE EXPERIENCE GAINED.
+1944|24|THE TRUCK IS ESCAPING
+1945|15|THREAT IMMINENT
+1946|40|THRUSTERS ARE OFFLINE DUE TO EMP EFFECT
+1947|8|TIME:
+1948|15|TO ACCEPT
+1949|8|TONY
+1950|15|TONY STARK
+1951|8|TUTORIAL
+1952|8|Tab
+1953|15|Takashi Hodama
+1954|15|Tali Fischer
+1955|15|Talia Aznavour
+1956|24|Talk to me, Tony.
+1957|8|Tank
+1958|24|Targets activated.
+1959|8|Targets?
+1960|15|Terrence Howard
+1961|31|Test the new Iron Man suit.
+1962|56|Testing your failsafe.  You are reckless, Stark.
+1963|40|Testing your failsafe.  You're reckless.
+1964|31|Thanks for the heads up, Jarvis
+1965|24|That son of a bitch.
+1966|40|That train's not going anywhere. 
+1967|63|That was a lot of Stark weaponry you destroyed in there. 
+1968|15|That was rude.
+1969|40|That's Scarlotti!  Patch me through.
+1970|40|That's a hell of a reach, Scarlotti.
+1971|24|That's a joke. Right?
+1972|24|That's all I need.
+1973|63|That's all they were good for: fireworks and scrap metal.
+1974|63|That's how they're doing it. Now I know what I need to do.
+1975|88|That's right, I'm retired. Just give me my gold watch and take away my parking pass. OK?
+1976|47|That's right. And you are in serious trouble. 
+1977|40|That's the main cache up ahead. 
+1978|40|That's...[gasp]...what it will take!
+1979|47|The Iron Man save game data may be corrupted.
+1980|94|The Iron Man save game data may be corrupted.\n\nAre you sure you wish to delete this save file?
+1981|108|The SUIT is the reason for  these attacks, Tony. Don't you get it? YOU'RE the reason all this is happening. 
+1982|31|The Stark legacy ends with you!
+1983|115|The analog controller is not detected. Please reinsert an analog controller and press the START button to continue.
+1984|40|The best micro-rockets money can buy.
+1985|47|The captain's got the ship pretty far north.
+1986|31|The city has been evacuated.
+1987|56|The core may be vulnerable to melee attacks, sir.
+1988|56|The drones are holding the soldiers captive, sir. 
+1989|63|The game disc could not be read. It may be dirty or damaged.
+1990|122|The guys who run AIM have lost their minds, Rhodey. They should be running board meetings, not launching military attacks.
+1991|226|The military has lost communication with a prototype aircraft carrier. All signs suggest the involvement of AIM - and with it, the use of Stark Industries weapons. Recover the ship, save the crew and eliminate any AIM threats.
+1992|47|The only weapon that's leaving this cave is me.
+1993|112|The satellite images showed construction, but we assumed it was another AIM research facility.  Good find, Tony.
+1994|47|The save game data may be corrupted. \nRetry?
+1995|72|The status of save game has changed. Would you like to continue saving?
+1996|56|The status of the memory card (PS2) has changed.
+1997|47|The suit's damaged. I'll be in my workshop.
+1998|40|The tide always turns, eh Stark?
+1999|72|The weapons that I sold them. Something sort of poetic about that.
+2000|47|Then we need a way to short-circuit his suit.
+2001|31|Then where did it come from?
+2002|63|There are no logical strategic targets within range, sir.
+2003|56|There are several population centers within range. 
+2004|72|There is insufficient space.\nDo you wish to continue without saving?
+2005|138|There is not enough available space in the Wii System Memory. Either move data to an SD Card or delete data on the Data Management Screen.
+2006|47|There may be a control mechanism nearby, sir.
+2007|40|There were civilian casualties, sir.
+2008|24|There. All done.
+2009|79|These Maggia guys are ANIMALS. I can't believe I did business with them.  
+2010|31|These guys can't hide from me.
+2011|47|These guys have no business using my weapons.
+2012|96|These guys never had a chance against me.  Jarvis, confirm that all weapons have been destroyed.
+2013|166|These smaller rockets still pack the same punch as their larger cousins, but with the added advantage of allowing the Iron Man suit to carry more for the same weight.
+2014|47|They can't hide from me. Is this their HQ?
+2015|24|They just won't quit.
+2016|40|They're coming. You have to leave now. 
+2017|79|They're even a threat to our military.  What did you sell these guys, Tony?
+2018|40|They're loading the cargo onto trains.
+2019|72|Think that suit of yours can handle the impact of a head-on collision?
+2020|31|This better be the last one.
+2021|188|This first-ever Iron Man suit was built during the character's initial appearance in "Tales of Suspense #39", and this design originates from the interpretation from "Iron Man Vol. 4 #5". 
+2022|47|This is Bullski.  Send reinforcements now.
+2023|47|This is Pepper calling... come in... Tony?
+2024|47|This is a waste of time, Whitney. Come out.
+2025|83|This is absolutely out of control. I'm going to talk to Washington, see if I can - 
+2026|56|This is dedication.  You've lost heart.  Now I win.
+2027|31|This is not a game, Stark.
+2028|47|This is the place. Any idea where Pepper is?
+2029|31|This isn't a game, Horgan.
+2030|117|This situation is no good. We must have billions of dollars worth of inventory in these hangars. We're sitting ducks.
+2031|205|This system disables the auto-hovering system when above a vehicular enemy, allowing the Iron Man suit to be used as a crude spear, inflicting great damage to anyone who happens to be under it at the time.
+2032|15|Thomas Gillet
+2033|122|Those EMPs need to go.  I need my radar to find Pepper, and if you're not around, I'm just gonna end up talking to myself.
+2034|79|Three EMP transmitters detected in the area, sir. My systems are breaking down.
+2035|47|Three weapon caches detected, sir. Marking. 
+2036|24|Thunderbolt EMP Rockets
+2037|15|Tiana Smith
+2038|15|Tim Evans
+2039|24|Time of Completion
+2040|15|Timothy Lyttle
+2041|15|Tina Dang
+2042|15|Tom Bingle
+2043|15|Tom Dudley
+2044|8|Tom East
+2045|15|Tommy Tran
+2046|8|Tony Lo
+2047|174|Tony Stark crafted the first-ever Iron Man suit as the prisoner of militants in Afghanistan. With the help of Yinsen, he constructed this key instrument to his heroic escape.
+2048|56|Tony Stark, just where do you think you're going?
+2049|31|Tony Stark. Man of the hour.
+2050|192|Tony constructed the Mark II with an emphasis on exploring flight potential. As the first suit of Iron Man armor built at Stark Industries, the Mark II armor was soon replaced by the Mark III.
+2051|56|Tony is that you? What are you doing on this frequency?
+2052|8|Tony!
+2053|72|Tony!  You have to stop him!  He could take out the whole island! 
+2054|24|Tony! Are you all right?
+2055|47|Tony! Are you all right? What just happened? 
+2056|15|Tony! Help me! 
+2057|47|Tony! I'm in the reactor core control center.
+2058|56|Tony! Stane's here! He's sealed off the building.
+2059|31|Tony! What's your status?
+2060|56|Tony! Where are you going? The base is back there!
+2061|63|Tony,  take it easy.  You shouldn't even be alive after that.
+2062|125|Tony, I think you're making a mistake. A lot of people depend on their jobs here...you sure you want to shut everything down?
+2063|56|Tony, Stane is here. He's been trying to reach you.
+2064|40|Tony, come back home. It's no use. 
+2065|31|Tony, did you catch that?
+2066|83|Tony, the satellites are showing several bunkers. Frost is probably in one of them.
+2067|31|Tony, you lost? Get back there!
+2068|56|Tony. AIM's main computers should be somewhere there.
+2069|8|Tony...
+2070|8|Tony?
+2071|8|Tony?...
+2072|24|Total Enemies Killed
+2073|15|Total Revives
+2074|24|Tough for YOU, maybe.
+2075|24|Train ahead, sir.
+2076|15|Tristan Carree
+2077|24|Tristan Higgins-Goodell
+2078|15|Tristan Lapalme
+2079|15|Tristan Rivard
+2080|15|Turbo Boost
+2081|8|Turret
+2082|87|Two AIM projects looking for power sources.  What are they looking to power?  And why? 
+2083|8|U
+2084|8|UPGRADES
+2085|24|USER EXPERIENCE GROUP
+2086|15|USER TESTERS
+2087|88|USING A SYSTEM USES ENERGY. RUNNING OUT OF ENERGY DISABLES THAT SYSTEM FOR A SHORT TIME.
+2088|8|Umlaut
+2089|56|Unclear, sir.  I suggest a manual sweep of the area.
+2090|15|Underline
+2091|24|Unibeam Extra Range
+2092|15|Unibeam Mk I
+2093|15|Unibeam Mk II
+2094|15|Unibeam Mk III
+2095|15|Unibeam Mk IV
+2096|15|Unibeam Mk V
+2097|15|Unibeam Mk VI
+2098|82|Unit has heavy armor and multiple weapon pods. Suggest targeting exposed weaponry.
+2099|24|Unknown.  Scanning.
+2100|15|Unlabeled
+2101|8|Up
+2102|15|Use the mouse
+2103|157|Using a double capacitor coupling along with a better alloy for wiring has allowed the Repulsors and Unibeam to now deliver a much greater concussive charge.
+2104|104|Using an advanced ballistic sub-system, this minigun has much greater accuracy than the previous models.
+2105|8|V
+2106|40|VICE PRESIDENT, BUSINESS DEVELOPMENT
+2107|40|VICE PRESIDENT, CORPORATE PLANNING
+2108|47|VICE PRESIDENT, FILM PRODUCTION AND DEVELOPMENT
+2109|47|VICE PRESIDENT, INTERACTIVE/EXECUTIVE PRODUCER
+2110|40|VICE PRESIDENT, PRODUCT DEVELOPMENT
+2111|8|VIDEO
+2112|8|VIDEOS
+2113|15|VISUAL EFFECTS
+2114|15|VOICE ACTORS
+2115|15|VOICE DIRECTOR
+2116|24|VP / CREATIVE DIRECTOR
+2117|15|Valerie Arem
+2118|8|Vehicles
+2119|15|Victor Lucas
+2120|15|Victoria Alonso
+2121|8|Villains
+2122|15|Vincent Chin
+2123|15|Vincent Fiset
+2124|15|Vincent Noiret 
+2125|24|Véronique Bruneau
+2126|8|W
+2127|8|WARNING!
+2128|8|WEAPON
+2129|15|WEAPON SELECT
+2130|24|WEAPON SYSTEM ONLINE
+2131|83|WEAPON UPGRADES ARE AVAILABLE BETWEEN MISSIONS ONCE ENOUGH EXPERIENCE IS COLLECTED.
+2132|72|WEAPONS COLLECT EXPERIENCE EVERY TIME THEY ARE USED TO DESTROY AN ENEMY.
+2133|24|WEAPONS RELOADED
+2134|15|WEB DEVELOPER
+2135|15|WEB PRODUCER
+2136|56|WHEN A SYSTEM IS BOOSTED, THE OTHER TWO BECOME WEAKER.
+2137|56|WHEN A THREAT IS TOO FAR, USE COVER TO GET CLOSER.
+2138|72|WHEN IN THE AIR, IRON MAN WILL ALWAYS GO WHERE THE CAMERA IS LOOKING. 
+2139|72|WHEN YOU FALL FROM HIGH ENOUGH, YOUR WEIGHT CAUSES A STUNNING SHOCKWAVE.
+2140|8|WHITNEY
+2141|15|WHITNEY FROST
+2142|40|Wait a minute. I KNOW these guys.
+2143|56|Wait a second...I know that voice!  Tony Stark?!
+2144|63|Wait a second...I know that voice…  Tony Stark?!
+2145|24|Want me to do it again?
+2146|24|Warning - Corrupted data
+2147|47|Warning: permanent heart failure imminent.
+2148|47|We are in position, ready to make our run.
+2149|98|We don't judge our clients. That's not good for business.  You could learn a thing or two from us.
+2150|84|We lost contact with the ship some time ago.  It's state-of-the-art. Worth billions.
+2151|31|We still can't reach Stane.
+2152|72|We warned you. We told you to walk away. You should have listened.
+2153|40|We won't stop until we GET that suit...
+2154|31|We're OK. What is going on?
+2155|31|We're getting out of here.
+2156|79|We're looking for weapons, Jarvis. Shipments, storage. Anything like that.
+2157|109|We're moving all the residents out of the city. We don't want any collateral damage when we move in on Stane.
+2158|47|We've detected someone down by the cannon.
+2159|24|Weapon Crates Destroyed
+2160|63|Weapon systems activated on gunship.  Suggest immediate action.
+2161|24|Weapons Transport
+2162|24|Welcome back, Jarvis.
+2163|47|Welcome to the home of the Nefaria family.
+2164|31|Well, I guess we'll find out.
+2165|47|Were you serious back there? No more weapons?
+2166|40|What  the  HELL  are you doing, Tony?
+2167|31|What are you talking about?
+2168|24|What did you do to her?
+2169|31|What do you suggest, sir?
+2170|56|What do you think, Rhodes? I sealed all the depots.
+2171|24|What just happened?
+2172|15|What men? Who?
+2173|63|What the hell is going on here? Is this some military exercise?
+2174|15|What was that?
+2175|47|What's the best way in? The loading bay doors?
+2176|72|What's your blood alcohol level, Tony?  What the hell are you doing?  
+2177|8|What?
+2178|24|What? How did you... 
+2179|103|What? It can't be Maggia. They're your clients! I just called them yesterday to cancel their contract! 
+2180|193|When in Strong Propulsion Mode, Iron Man can punch through all enemies destroying them instantly. Warning: Iron Man's armor will take a certain amount of damage, depending on the type of enemy.
+2181|72|When we started, this suit was just scrap metal! NOW look at it.
+2182|40|Where do you think you're going, Stane?
+2183|24|Where to now, Jarvis?
+2184|15|Where's Pepper?
+2185|84|While you're there, if you can find a  terminal, I'd love to see what AIM is hiding.
+2186|31|Whitney, it's Tony Stark. 
+2187|40|Who do you think you are, Stark?
+2188|15|Who is this? 
+2189|47|Why hide, Whitney? You know I'll find you.
+2190|40|Why would they target their own reactor?
+2191|47|Why, Jarvis, what would I do without you.
+2192|15|Will Jenkins
+2193|15|Will Pilgrim
+2194|15|With Dash
+2195|24|With Floor Punch
+2196|15|With Kamikaze
+2197|24|With Power Stomp
+2198|243|With the full resources and technology of Stark Industries at your disposal, you have honed the concepts behind the original Iron Man armor into a technological marvel. Test the Mark II armor's capabilities in the skies above Stark Industries.
+2199|120|Would you like to continue without saving?\n\nWarning: Autosave feature will be turned off if you continue without saving.
+2200|56|Would you like to create a Iron Man save game file?
+2201|85|Would you like to load game data?\nWarning: current game settings will be overwritten.
+2202|101|Would you like to reload your last saved game?  \nWarning: game progress since that save will be lost.
+2203|47|Would you like to save the game in progress? 
+2204|15|Wouter Van Vugt
+2205|63|Wrong direction, sir. Let me redirect you to the battlefield.
+2206|8|X
+2207|15|XL360 GG556mm
+2208|24|XL360 GG556mm V2.0
+2209|24|XL360 GG556mm V3.0
+2210|15|Xavière Hardy
+2211|8|Y
+2212|8|YES
+2213|8|YINSEN
+2214|31|YOU JUST FREED A CIVILIAN.
+2215|31|YOU JUST FREED CIVILIANS.
+2216|15|Yasmin Merabet
+2217|15|Yeah, Tony!
+2218|40|Yeah, those look mighty familiar.
+2219|15|Yeah.  Why?
+2220|113|Yeah. But they weren't my ONLY buyers. There are still plenty of Stark weapons out there, and I'm gonna find 'em.
+2221|31|Yeah. It's pretty badass.
+2222|8|Yen
+2223|8|Yes
+2224|133|Yes sir. Location confirmed. The men who attacked Stark Industries are here. And so are several weapons caches. All Stark technology.
+2225|40|Yes sir... Connection established.
+2226|8|Yes!
+2227|24|Yes,  AIM central.
+2228|15|Yes, sir.
+2229|31|Yes, sir. Estimated time?
+2230|79|Yes, sir. The control panel for the gate is located behind that large window.
+2231|85|Yes. These men were right to kidnap you. You could have built great weapons for them.
+2232|83|Yes. This thing is a killing machine. I NEVER would  have built anything like this.
+2233|31|Yinsen would have loved this.
+2234|8|Yinsen!
+2235|31|Yinsen! What's going on? 
+2236|116|Yinsen, this is ridiculous. I should be dead. But not only am I alive, I'm stronger than I've ever been in my life. 
+2237|47|Yinsen, we're in business. The suit works.
+2238|24|Yohann Boudreault
+2239|91|You better get back here... there's some people that want to talk to you about that suit...
+2240|72|You can't change the rules, Stark.  They've always been the same.
+2241|15|You did it!
+2242|40|You did it, Tony. Maggia's finished.
+2243|72|You fishing for compliments?  You know no one can compete with you.
+2244|79|You go ahead and clear the way. I'll keep in contact through this channel.
+2245|91|You have completed Story mode. You must go back to the Level selector to replay the levels.
+2246|40|You have no business here. Get out.
+2247|47|You have to leave! They're using me as bait.
+2248|56|You interfered, Stark. Now we're going to bury you. 
+2249|40|You kidding?  This is child's play.
+2250|15|You knew her?
+2251|223|You know Stane must be stopped, but AIM poses a much more immediate threat. In its desperate state, AIM is capable of anything - including the use of a powerful island-based cannon against civilians. Don't let that happen. 
+2252|56|You know what...I think I can take care of this. 
+2253|47|You know what?  I'll do a better job this time.
+2254|72|You know why these soldiers are here? Because my weapons are here.
+2255|128|You know. Jarvis. At first I thought Maggia just sold weapons to these guys. But now I think they're actually WORKING together. 
+2256|24|You never listen, Tony.
+2257|159|You return to Stark Industries searching for answers. Why is AIM willing to go to such great lengths to acquire power sources? What are they trying to develop?
+2258|84|You see? I've got you under my control again! Give up, you cannot hope to defeat me!
+2259|79|You should have given me that suit, Tony. Then this never would have happened.
+2260|72|You should have played ball, Tony. You should have given me that suit.
+2261|122|You shut me out, Tony. Kept your suit from me, from all of us. You think just because you have an idea, it belongs to you?
+2262|83|You son of a bitch!  My work helped make you rich.  You should have never fired me.
+2263|31|You sure you want to do that?
+2264|47|You will not wake up the next time, Stark.
+2265|40|You will not wake up the next time.
+2266|31|You'll never change, Tony.
+2267|40|You're digging your own grave Stark!
+2268|24|You're the boss.
+2269|24|You're weak, Stark!
+2270|40|You've brought this on yourself, Tony.
+2271|40|You've fallen into my trap, Iron Man!
+2272|168|You've identified Maggia's last remaining stronghold, a flying fortress that serves as an airborne military staging area. Destroy it and end Maggia's villainy for good.
+2273|40|You've made a mistake coming here. 
+2274|47|You've resisted again? But my machines...
+2275|40|Your dad would be ashamed of you.
+2276|131|Your former captors have hidden several caches of Stark weapons throughout the area. Find them and cripple their military capacity.
+2277|15|Yves Lachance
+2278|8|Z
+2279|15|Zach McGowan
+2280|24|Zeus EMP Pulse Rifle
+2281|8|^
+2282|24|^message_CA_pc_f_key
+2283|31|^message_ca_1^message_ca_1p
+2284|15|^message_ca_1p
+2285|31|^message_ca_2^message_ca_2p
+2286|15|^message_ca_2p
+2287|31|^message_ca_3^message_ca_3p
+2288|15|^message_ca_3p
+2289|31|^message_ca_4^message_ca_4p
+2290|15|^message_ca_4p
+2291|15|^message_ca_ap
+2292|15|^message_ca_cp
+2293|31|^message_ca_nl^message_ca_nr
+2294|31|^message_ca_nu^message_ca_nd
+2295|31|^message_ca_wl^message_ca_wr
+2296|31|^message_ca_wu^message_ca_wd
+2297|15|^message_ca_zp
+2298|79|© 1970 Courtesy of ESSEX MUSIC INTERNATIONAL INC the Richmond organization 
+2299|24|Élise Saint-Aubin
+2300|15|Éric Caron
+2301|15|Éric Hains
+2302|15|Éric Rouer
+2303|15|Éric Warin
+2304|8|ā
+2305|8|ă
+2306|15|谁
+2307|15|调

@@ -1,0 +1,308 @@
+[
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_TRIANGLE",
+  "count": 3,
+  "offset": 22528
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_SQUARE",
+  "count": 3,
+  "offset": 22752
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_CIRCLE",
+  "count": 3,
+  "offset": 22976
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_CROSS",
+  "count": 3,
+  "offset": 23200
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_ARROW_UP",
+  "count": 3,
+  "offset": 23424
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_ARROW_DOWN",
+  "count": 3,
+  "offset": 23648
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_ARROW_LEFT",
+  "count": 3,
+  "offset": 23872
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_ARROW_RIGHT",
+  "count": 3,
+  "offset": 24096
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_R",
+  "count": 3,
+  "offset": 24320
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_L",
+  "count": 3,
+  "offset": 24544
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_R1",
+  "count": 3,
+  "offset": 24768
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_R2",
+  "count": 3,
+  "offset": 24992
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_L1",
+  "count": 3,
+  "offset": 25216
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_L2",
+  "count": 3,
+  "offset": 25440
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_SELECT",
+  "count": 3,
+  "offset": 25664
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_START",
+  "count": 3,
+  "offset": 25888
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_SELECT_LARGE",
+  "count": 3,
+  "offset": 26112
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_START_LARGE",
+  "count": 3,
+  "offset": 26336
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_THUMBSTICK_LEFT",
+  "count": 3,
+  "offset": 26560
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_THUMBSTICK_RIGHT",
+  "count": 3,
+  "offset": 26784
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_THUMBSTICK_MOVE",
+  "count": 3,
+  "offset": 27008
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_THUMBSTICK_MOVE_H",
+  "count": 3,
+  "offset": 27232
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_THUMBSTICK_MOVE_V",
+  "count": 3,
+  "offset": 27456
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_THUMBSTICK_TURN",
+  "count": 3,
+  "offset": 27680
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_THUMBSTICK_L3",
+  "count": 3,
+  "offset": 27904
+ },
+ {
+  "file": "ironman/gamehud/en/gamehud.win",
+  "key": "CI_THUMBSTICK_R3",
+  "count": 3,
+  "offset": 28128
+ },
+ {
+  "file": "ironman/global/en/global.win",
+  "key": "fontdefault",
+  "count": 66,
+  "offset": 90720
+ },
+ {
+  "file": "ironman/global/en/global.win",
+  "key": "TRC_CONTROLLER_REMOVED",
+  "count": 3,
+  "offset": 107168
+ },
+ {
+  "file": "ironman/lvloader/en/lvloader.win",
+  "key": "GAME_SLOT",
+  "count": 2,
+  "offset": 8032
+ },
+ {
+  "file": "ironman/lvloader/en/lvloader.win",
+  "key": "TRC_CONTROLLER_REMOVED_SCEE",
+  "count": 3,
+  "offset": 19072
+ },
+ {
+  "file": "ironman/ms01/en/ms01.win",
+  "key": "MS01_DIA_TUTO_MELEE",
+  "count": 3,
+  "offset": 8864
+ },
+ {
+  "file": "ironman/ms01/en/ms01.win",
+  "key": "MS01_DIA_TUTO_DESTR",
+  "count": 3,
+  "offset": 9344
+ },
+ {
+  "file": "ironman/ms01/en/ms01.win",
+  "key": "MS01_DIA_TUTO_WEAPON",
+  "count": 3,
+  "offset": 9728
+ },
+ {
+  "file": "ironman/ms01/en/ms01.win",
+  "key": "MS01_DIA_TUTO_MOVE",
+  "count": 9,
+  "offset": 10208
+ },
+ {
+  "file": "ironman/ms01/en/ms01.win",
+  "key": "MS01_DIA_TUTO_LOOK",
+  "count": 3,
+  "offset": 10720
+ },
+ {
+  "file": "ironman/ms02/en/ms02.win",
+  "key": "MS02_TUT_HOVERUP",
+  "count": 3,
+  "offset": 11552
+ },
+ {
+  "file": "ironman/ms02/en/ms02.win",
+  "key": "MS02_TUT_CUTHOVER",
+  "count": 3,
+  "offset": 11904
+ },
+ {
+  "file": "ironman/ms02/en/ms02.win",
+  "key": "MS02_TUT_DASH",
+  "count": 3,
+  "offset": 13024
+ },
+ {
+  "file": "ironman/ms02/en/ms02.win",
+  "key": "MS02_TUT_DASH2",
+  "count": 11,
+  "offset": 13280
+ },
+ {
+  "file": "ironman/ms02/en/ms02.win",
+  "key": "MS02_TUT_FLOORPUNCH",
+  "count": 3,
+  "offset": 13984
+ },
+ {
+  "file": "ironman/ms02/en/ms02.win",
+  "key": "MS02_TUT_FLIGHT",
+  "count": 3,
+  "offset": 14464
+ },
+ {
+  "file": "ironman/ms02/en/ms02.win",
+  "key": "MS02_TUT_EXTRASPEED",
+  "count": 3,
+  "offset": 14816
+ },
+ {
+  "file": "ironman/ms02/en/ms02.win",
+  "key": "MS02_TUT_TIGHT",
+  "count": 11,
+  "offset": 15104
+ },
+ {
+  "file": "ironman/ms02/en/ms02.win",
+  "key": "MS02_TUT_FIRE",
+  "count": 3,
+  "offset": 15808
+ },
+ {
+  "file": "ironman/ms02/en/ms02.win",
+  "key": "MS02_TUT_CHESTBEAM",
+  "count": 3,
+  "offset": 16192
+ },
+ {
+  "file": "ironman/ms02/en/ms02.win",
+  "key": "MS02_TUT_ENERGY1",
+  "count": 3,
+  "offset": 16960
+ },
+ {
+  "file": "ironman/ms02/en/ms02.win",
+  "key": "MS02_TUT_ENERGY2",
+  "count": 3,
+  "offset": 17536
+ },
+ {
+  "file": "ironman/ms02/en/ms02.win",
+  "key": "MS02_TUT_ENERGY3",
+  "count": 3,
+  "offset": 18016
+ },
+ {
+  "file": "ironman/ms02/en/ms02.win",
+  "key": "MS02_TUT_ENERGY4",
+  "count": 3,
+  "offset": 18368
+ },
+ {
+  "file": "ironman/ms02/en/ms02.win",
+  "key": "MS02_TUT_180FLIP",
+  "count": 3,
+  "offset": 18688
+ },
+ {
+  "file": "ironman/ms03/en/ms03.win",
+  "key": "MS03_TUTORIAL_WEAPON",
+  "count": 3,
+  "offset": 8960
+ }
+]
