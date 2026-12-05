@@ -36,7 +36,31 @@ oyun çökmez.
 - Python 3.8+ ve bash. Windows'ta Git Bash, Linux/macOS'ta normal terminal; oyun
   Wine/Proton üzerinde de çalışır (test edildi).
 
-## Kurulum
+## Kurulum (Windows)
+
+1. Python 3'ü kurun: <https://www.python.org/downloads/> — kurulum ekranında
+   **"Add python.exe to PATH"** kutusunu işaretleyin.
+2. Bu depoyu `TR_Patch` adıyla **oyunun kurulu olduğu klasörün içine** koyun:
+
+   ```
+   Iron Man\
+     IronMan.exe
+     engine.ini
+     ironman\
+     TR_Patch\      <- bu depo
+   ```
+
+3. `TR_Patch\install.bat` dosyasına çift tıklayın.
+   - Uzun çevirileri atlamak için: `install.bat --safe`
+   - Elle kurmak isterseniz: `python apply.py --target en --backup`
+4. Oyunu her zamanki gibi `GameLauncher.exe` ile açın.
+
+Geri alma: `TR_Patch\uninstall.bat` (çift tıkla) veya `python restore.py`.
+
+> `Program Files` altında izin hatası alırsanız oyun klasörünü yazılabilir bir yere
+> taşıyın ya da kurulumu yönetici olarak çalıştırın. Yama yönetici izni istemez.
+
+## Kurulum (Linux / macOS / Wine)
 
 ```bash
 cd "TR_Patch"
@@ -67,7 +91,9 @@ Geri alma (birebir orijinal dosyalar):
 | `merge.py` | Çevirileri birleştirip `translations.json` üretir ve doğrular |
 | `apply.py` | Çeviriyi `en/` dosyalarına yazar (`--target en --backup`) |
 | `setup_ini.py` | (Deneysel) `engine.ini` üzerinden TR dil kodunu açar/kapatır |
-| `install.sh` / `uninstall.sh` | Tek komutla kurulum / geri alma |
+| `install.sh` / `uninstall.sh` | Linux/macOS/Wine için tek komutla kurulum / geri alma |
+| `install.bat` / `uninstall.bat` | Windows için çift tıkla kurulum / geri alma |
+| `restore.py` | `*.win.orig` yedeklerini birebir geri yükler (tüm platformlar) |
 | `docs/ekran.png` | README için ekran görüntüsü |
 
 ## Kapsam dışı
