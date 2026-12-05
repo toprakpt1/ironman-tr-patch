@@ -57,6 +57,16 @@ def main():
             placeholder_mismatch.append((tid, eph, tph, english[:60], tr[:60]))
         translations[english] = tr
 
+    # Strings listed in exclude.json are functional identifiers the engine
+# looks up by value; keep them exactly as the original English.
+    exclude_path = os.path.join(HERE, 'exclude.json')
+    if os.path.exists(exclude_path):
+        excluded = load('exclude.json')
+        for english in excluded:
+            if english in translations:
+                translations[english] = english
+                print('excluded:', repr(english[:70]))
+
     override_path = os.path.join(HERE, 'overrides.json')
     if os.path.exists(override_path):
         overrides = load('overrides.json')
