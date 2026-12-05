@@ -15,7 +15,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from winfmt import read_strings, patch
+from winfmt import read_strings, patch, sanitize
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -33,7 +33,8 @@ def main():
     for english, turkish in translations.items():
         if turkish == english:
             continue
-        reverse.setdefault(turkish, english)
+        # apply.py writes the sanitized form, so map that back to English
+        reverse.setdefault(sanitize(turkish), english)
 
     worlds = set(args.worlds.split(',')) if args.worlds else None
     total = 0
@@ -45,6 +46,9 @@ def main():
             if not fn.endswith('.win'):
                 continue
             path = os.path.join(d, fn)
+            if os.path.exists(path + '.orig'):
+                # uninstall.sh already restored the exact original file
+                continue
             buf, records = read_strings(path)
             stats = {'patched': 0}
             patch(buf, records, reverse, stats)

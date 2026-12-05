@@ -6,6 +6,9 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from winfmt import sanitize
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
@@ -95,6 +98,11 @@ def main():
         for k in untranslated_words[:20]:
             print('  ', repr(k[:80]))
         sys.exit(1)
+
+    # Fold letters the game font cannot render (ş/ğ/İ) so no value can crash
+    # the renderer at runtime.
+    translations = {english: sanitize(turkish)
+                    for english, turkish in translations.items()}
 
     with open(os.path.join(HERE, 'translations.json'), 'w', encoding='utf-8') as fh:
         json.dump(translations, fh, ensure_ascii=False, indent=1)

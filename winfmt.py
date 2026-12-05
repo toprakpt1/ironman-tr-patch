@@ -18,6 +18,26 @@ import re
 import struct
 from dataclasses import dataclass, field
 
+# The game's bitmap font only contains Latin-1 (plus a couple of dozen extra
+# letters).  These Turkish letters are NOT in it: the renderer either reads
+# past its glyph table ("Unhandled page fault", game quits) or silently draws
+# the glyph of a different letter.  Fold them to the closest supported letter
+# so the patch cannot crash the engine.
+GLYPH_MAP = str.maketrans({
+    '\u0130': 'I',   # İ
+    '\u0131': 'i',   # ı
+    '\u015f': 's',   # ş
+    '\u015e': 'S',   # Ş
+    '\u011f': 'g',   # ğ
+    '\u011e': 'G',   # Ğ
+})
+
+
+def sanitize(text):
+    """Replace letters the game font cannot draw with safe equivalents."""
+    return text.translate(GLYPH_MAP)
+
+
 MARKER = bytes.fromhex('ab ab ab ab 02 07 64 00')
 TAG40 = struct.pack('<I', 0x40)
 TAG0C = struct.pack('<I', 0x0C)
@@ -168,14 +188,23 @@ def entries(buf, records):
     return out
 
 
-def patch(buf, records, translations, stats=None):
+def patch(buf, records, translations, stats=None, skip_longer=False):
+    """Write translations into the file buffer.
+
+    Answers are always passed through sanitize(); with skip_longer any
+    translation that is longer than the original English text is left alone.
+    """
     failures = []
     for rec in records:
         for i, slot in enumerate(rec.slots):
             english = slot.read(buf)
             if not english or english not in translations:
                 continue
-            turkish = translations[english]
+            turkish = sanitize(translations[english])
+            if skip_longer and len(turkish) > len(english):
+                if stats is not None:
+                    stats['skipped'] = stats.get('skipped', 0) + 1
+                continue
             if not slot.write(buf, turkish):
                 failures.append((rec.key, i, english, turkish, slot.capacity))
             elif stats is not None:
